@@ -1,0 +1,2915 @@
+{
+  "schema": "natek-quizzes/1",
+  "items": {
+    "es-b1-day02": [
+      {
+        "id": "es-b1-day02-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Mientras caminaba hacia el trabajo una mañana, vi a mi antiguo profesor y hablamos casi una hora.",
+        "sentenceEs": "Mientras caminaba hacia el trabajo una mañana, vi a mi antiguo profesor y hablamos casi una hora.",
+        "choices": [
+          "في مرة الصبح، وأنا ماشي على الشغل، شفت أستاذي القديم واتكلمنا ساعة تقريبًا.",
+          "الليلة دي كنت بقرا رواية، وفجأة حد خبط على الباب، ولما فتحت ملقتش حد.",
+          "في مرة الصبح، وأنا ماشي على الشغل، شفت أستاذي القديم واتكلمنا ساعتين تقريبًا.",
+          "أول ما كنت خارج من البيت، المطر بدأ ينزل بغزارة، فرجعت دخلت وأخدت شمسية."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day02",
+        "sourceSentenceId": "es-b1-day02-s02",
+        "explanationAr": "«Mientras caminaba hacia el trabajo una mañana, vi a mi antiguo profesor y hablamos casi una hora.» معناها إنه وهو ماشي على الشغل الصبح شاف أستاذه القديم واتكلموا ساعة تقريبًا، مش ساعتين."
+      },
+      {
+        "id": "es-b1-day02-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Estudiábamos para el examen en la biblioteca cuando se fue la luz y ____ que salir a la calle.",
+        "sentenceEs": "Estudiábamos para el examen en la biblioteca cuando se fue la luz y ____ que salir a la calle.",
+        "choices": [
+          "tuvieron",
+          "tuvimos",
+          "tuviera",
+          "tener"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day02",
+        "sourceSentenceId": "es-b1-day02-s04",
+        "explanationAr": "«Estudiábamos para el examen en la biblioteca cuando se fue la luz y tuvimos que salir a la calle.» — الكلمة الصحيحة هي «tuvimos» لأن الفاعل إحنا، فالفعل لازم يبقى «tuvimos que salir» مش «tuvieron»."
+      },
+      {
+        "id": "es-b1-day02-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Mi madre cocinaba cuando entré en la cocina y le conté que había perdido el trabajo esa misma mañana.",
+        "sentenceEs": "Mi madre cocinaba cuando entré en la cocina y le conté que había perdido el trabajo esa misma mañana.",
+        "choices": [
+          "أمي كانت بتطبخ، وأنا دخلت المطبخ وحكيتلها إني لقيت شغل الصبح اليوم ده.",
+          "أمي كانت بتطبخ، وأنا دخلت المطبخ وحكيتلها إني خسرت الشغل الصبح اليوم ده.",
+          "أمي كانت بتطبخ، وأنا دخلت المطبخ وحكيتلها إني خسرت الشغل الأسبوع اللي فات.",
+          "كنت بتعشى في البيت مع أختي، وفجأة رن التليفون، وكل حاجة اتغيرت في دقيقة."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day02",
+        "sourceSentenceId": "es-b1-day02-s06",
+        "explanationAr": "«Mi madre cocinaba cuando entré en la cocina y le conté que había perdido el trabajo esa misma mañana.» معناها إنه خسر الشغل الصبح اليوم ده، مش لقى شغل ولا خسره الأسبوع اللي فات."
+      },
+      {
+        "id": "es-b1-day02-q04",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Ellos hablaban de ____ planes mientras yo miraba por la ventana y pensaba en otra cosa completamente distinta.",
+        "sentenceEs": "Ellos hablaban de ____ planes mientras yo miraba por la ventana y pensaba en otra cosa completamente distinta.",
+        "choices": [
+          "su",
+          "sus",
+          "nuestros",
+          "mis"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day02",
+        "sourceSentenceId": "es-b1-day02-s08",
+        "explanationAr": "«Ellos hablaban de sus planes mientras yo miraba por la ventana y pensaba en otra cosa completamente distinta.» — الكلمة الصحيحة هي «sus» لأنها بترجع على «Ellos» ومع «planes» الجمع."
+      },
+      {
+        "id": "es-b1-day02-q05",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Trabajaba en un café cuando conocí a la persona que después se convirtió en mi mejor amiga.",
+        "sentenceEs": "Trabajaba en un café cuando conocí a la persona que después se convirtió en mi mejor amiga.",
+        "choices": [
+          "كنت بشتغل في كافيه، وفي الفترة دي اتعرفت على الشخص اللي بقى بعدين أعز صاحبي.",
+          "واحنا مستنيين الأتوبيس تحت المطر، فجأة ظهر تاكسي وأنقذنا باقي اليوم.",
+          "كنت نايم مرتاح، وفي نفس اللحظة اللي كان الفجر بيطلع فيها، سمعت صوت قوي في الشارع وصحيت فجأة.",
+          "كنت بشتغل في كافيه، وفي الفترة دي اتعرفت على الشخص اللي بقى بعدين أعز صاحبتي."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day02",
+        "sourceSentenceId": "es-b1-day02-s10",
+        "explanationAr": "«Trabajaba en un café cuando conocí a la persona que después se convirtió en mi mejor amiga.» معناها إن اللي بقى أعز صاحبته بنت، مش صاحب."
+      }
+    ],
+    "es-b1-day03": [
+      {
+        "id": "es-b1-day03-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Si pudiera volver atrás, estudiaría otra carrera, aunque ahora sé que aquella decisión también me enseñó algo.",
+        "sentenceEs": "Si pudiera volver atrás, estudiaría otra carrera, aunque ahora sé que aquella decisión también me enseñó algo.",
+        "choices": [
+          "لو أقدر أرجع بالزمن، كنت هختار كلية تانية، مع إني دلوقتي عارف إن القرار ده معلّمنيش حاجة.",
+          "دلوقتي هاخد نفس القرار تاني، عشان مع إنه كان صعب، هو اللي جابلي الحياة اللي أنا فيها النهارده.",
+          "لو أقدر أرجع بالزمن، كنت هختار كلية تانية، مع إني دلوقتي عارف إن القرار ده علّمني حاجة برضه.",
+          "لو أقدر أرجع بالزمن، كنت هختار نفس الكلية، مع إني دلوقتي عارف إن القرار ده علّمني حاجة برضه."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day03",
+        "sourceSentenceId": "es-b1-day03-s01",
+        "explanationAr": "«Si pudiera volver atrás, estudiaría otra carrera, aunque ahora sé que aquella decisión también me enseñó algo.» معناها إنه كان هيختار كلية تانية، ومع كده معترف إن القرار القديم علّمه حاجة، مش إنه معلّمهوش حاجة."
+      },
+      {
+        "id": "es-b1-day03-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Ojalá ____ escuchado a mi abuela cuando me hablaba de ahorrar, porque ahora entiendo cada palabra que decía.",
+        "sentenceEs": "Ojalá ____ escuchado a mi abuela cuando me hablaba de ahorrar, porque ahora entiendo cada palabra que decía.",
+        "choices": [
+          "había",
+          "hubiera",
+          "habría",
+          "hubieron"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day03",
+        "sourceSentenceId": "es-b1-day03-s04",
+        "explanationAr": "«Ojalá hubiera escuchado a mi abuela cuando me hablaba de ahorrar, porque ahora entiendo cada palabra que decía.» — الكلمة الصحيحة هي «hubiera» لأن «Ojalá» مع حاجة فاتت بتاخد «hubiera» مش «habría»."
+      },
+      {
+        "id": "es-b1-day03-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Me arrepiento de no haber llamado a mi padre aquella semana, y todavía pienso en eso cuando estoy solo.",
+        "sentenceEs": "Me arrepiento de no haber llamado a mi padre aquella semana, y todavía pienso en eso cuando estoy solo.",
+        "choices": [
+          "نادم إني ماكلمتش بابا الأسبوع ده، ولسه بفكر في الموضوع ده لما أكون لوحدي.",
+          "نادم إني ماكلمتش بابا الأسبوع ده، ونسيت الموضوع خلاص.",
+          "مبسوط إني ماكلمتش بابا الأسبوع ده، ولسه بفكر في الموضوع ده لما أكون لوحدي.",
+          "كان المفروض أتكلم مع مديري قبل ما أوافق على النقل، عشان دلوقتي وحشتني مدينتي وأصحابي."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day03",
+        "sourceSentenceId": "es-b1-day03-s06",
+        "explanationAr": "«Me arrepiento de no haber llamado a mi padre aquella semana, y todavía pienso en eso cuando estoy solo.» معناها إنه نادم ولسه فاكر الموضوع لما يكون لوحدي، مش نسيه ولا مبسوط."
+      },
+      {
+        "id": "es-b1-day03-q04",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Debí haber pedido ayuda antes, pero en aquel momento creía que podía resolverlo todo yo solo sin ____ a nadie.",
+        "sentenceEs": "Debí haber pedido ayuda antes, pero en aquel momento creía que podía resolverlo todo yo solo sin ____ a nadie.",
+        "choices": [
+          "molestar",
+          "molestaba",
+          "moleste",
+          "molesté"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day03",
+        "sourceSentenceId": "es-b1-day03-s08",
+        "explanationAr": "«Debí haber pedido ayuda antes, pero en aquel momento creía que podía resolverlo todo yo solo sin molestar a nadie.» — الكلمة الصحيحة هي «molestar» لأن بعد «sin» بييجي المصدر."
+      },
+      {
+        "id": "es-b1-day03-q05",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Ojalá mis hijos puedan elegir con más calma que yo, y ojalá yo sepa escucharlos cuando me pidan consejo.",
+        "sentenceEs": "Ojalá mis hijos puedan elegir con más calma que yo, y ojalá yo sepa escucharlos cuando me pidan consejo.",
+        "choices": [
+          "يا ريت ولادي يقدروا يختاروا بسرعة أكتر مني، ويا ريتني أعرف أسمعهم لما يطلبوا مني نصيحة.",
+          "يا ريت ولادي يقدروا يختاروا بهدوء أكتر مني، ويا ريتني أعرف أسمعهم لما يطلبوا مني نصيحة.",
+          "لو جاتلي فرصة تانية، مش هقول أيوه بالسرعة دي، هسأل الأول إزاي هتغيّر حياتي.",
+          "يا ريت ولادي يقدروا يختاروا بهدوء أكتر مني، ويا ريتهم ماسمعونيش لما يطلبوا مني نصيحة."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day03",
+        "sourceSentenceId": "es-b1-day03-s10",
+        "explanationAr": "«Ojalá mis hijos puedan elegir con más calma que yo, y ojalá yo sepa escucharlos cuando me pidan consejo.» معناها إنه بيتمنى ولاده يختاروا بهدوء أكتر منه وإنه يعرف يسمعهم، مش يختاروا بسرعة ولا مايسمعهمش."
+      }
+    ],
+    "es-b1-day04": [
+      {
+        "id": "es-b1-day04-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Si tuviera más tiempo libre, aprendería a tocar la guitarra y viajaría por el norte de España.",
+        "sentenceEs": "Si tuviera más tiempo libre, aprendería a tocar la guitarra y viajaría por el norte de España.",
+        "choices": [
+          "لو كان عندي وقت فاضي أكتر، كنت هتعلم أعزف جيتار، وهلف شمال إسبانيا.",
+          "لو كان عندي وقت فاضي أكتر، كنت هتعلم أعزف جيتار، وهلف جنوب إسبانيا.",
+          "لو كل حاجة مشيت زي ما بنتمنى، بعد سنتين هنبقى عايشين بره وبنحكي لغة تانية كل يوم.",
+          "لو كان عندي فلوس أكتر، كنت هتعلم أعزف جيتار، وهلف شمال إسبانيا."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day04",
+        "sourceSentenceId": "es-b1-day04-s01",
+        "explanationAr": "«Si tuviera más tiempo libre, aprendería a tocar la guitarra y viajaría por el norte de España.» معناها إنه عايز وقت فاضي أكتر وهيلف شمال إسبانيا، مش جنوبها ولا عايز فلوس."
+      },
+      {
+        "id": "es-b1-day04-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Si hubiera aceptado aquel trabajo, ahora ____ en otra ciudad y probablemente no conocería a mi mujer.",
+        "sentenceEs": "Si hubiera aceptado aquel trabajo, ahora ____ en otra ciudad y probablemente no conocería a mi mujer.",
+        "choices": [
+          "vivía",
+          "viviré",
+          "viviría",
+          "viviera"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day04",
+        "sourceSentenceId": "es-b1-day04-s03",
+        "explanationAr": "«Si hubiera aceptado aquel trabajo, ahora viviría en otra ciudad y probablemente no conocería a mi mujer.» — الكلمة الصحيحة هي «viviría» لأن النتيجة في الحاضر بعد «si hubiera» بتاخد الشرطي."
+      },
+      {
+        "id": "es-b1-day04-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Si no hubiéramos perdido el tren, no habríamos conocido a esas personas tan interesantes en la estación.",
+        "sentenceEs": "Si no hubiéramos perdido el tren, no habríamos conocido a esas personas tan interesantes en la estación.",
+        "choices": [
+          "لو مكناش ضيّعنا القطر، كنا اتعرفنا على الناس الشيّقة دي في المحطة.",
+          "لو مكناش ضيّعنا القطر، مكناش اتعرفنا على الناس الشيّقة دي في المحطة.",
+          "لو مكناش ضيّعنا الأتوبيس، مكناش اتعرفنا على الناس الشيّقة دي في المحطة.",
+          "لولا الكلام ده، عمري ما كنت فهمت إن المشكلة مكنتش في الشغل، لكن في طريقة عيشنا معاه."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day04",
+        "sourceSentenceId": "es-b1-day04-s05",
+        "explanationAr": "«Si no hubiéramos perdido el tren, no habríamos conocido a esas personas tan interesantes en la estación.» معناها إنهم عشان ضيّعوا القطر اتعرفوا على الناس دي، مش إنهم كانوا هيتعرفوا عليهم برضه."
+      },
+      {
+        "id": "es-b1-day04-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Si yo fuera tú, hablaría con ella esta semana, antes de que sea demasiado tarde para explicar nada.",
+        "sentenceEs": "Si yo fuera tú, hablaría con ella esta semana, antes de que sea demasiado tarde para explicar nada.",
+        "choices": [
+          "لو كنت مكانكم، كنت هتكلم معاها الأسبوع ده، بعد ما يبقى الوقت متأخر جدًا لتفسير أي حاجة.",
+          "لو كنت مكانكم، كنت هتكلم معاه الأسبوع ده، قبل ما يبقى الوقت متأخر جدًا لتفسير أي حاجة.",
+          "وإيه رأيكوا لو بكره سيبنا كل حاجة ورحنا نعيش جنب البحر؟ هتبقى مجنونة، بس أنا حابب الفكرة.",
+          "لو كنت مكانكم، كنت هتكلم معاها الأسبوع ده، قبل ما يبقى الوقت متأخر جدًا لتفسير أي حاجة."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day04",
+        "sourceSentenceId": "es-b1-day04-s07",
+        "explanationAr": "«Si yo fuera tú, hablaría con ella esta semana, antes de que sea demasiado tarde para explicar nada.» معناها إنه بينصحه يتكلم معاها الأسبوع ده قبل ما الوقت يبقى متأخر، مش بعديه."
+      },
+      {
+        "id": "es-b1-day04-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Si no fuera por aquella conversación, nunca habría entendido que el problema no era el trabajo, ____ la forma de vivirlo.",
+        "sentenceEs": "Si no fuera por aquella conversación, nunca habría entendido que el problema no era el trabajo, ____ la forma de vivirlo.",
+        "choices": [
+          "sino",
+          "pero",
+          "aunque",
+          "mientras"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day04",
+        "sourceSentenceId": "es-b1-day04-s09",
+        "explanationAr": "«Si no fuera por aquella conversación, nunca habría entendido que el problema no era el trabajo, sino la forma de vivirlo.» — الكلمة الصحيحة هي «sino» لأنها بتيجي بعد نفي وبمعنى «لكن في الحقيقة»."
+      }
+    ],
+    "es-b1-day05": [
+      {
+        "id": "es-b1-day05-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "En mi opinión, aprender un idioma de adulto es más difícil que de niño, ya que el tiempo y la vergüenza juegan en contra.",
+        "sentenceEs": "En mi opinión, aprender un idioma de adulto es más difícil que de niño, ya que el tiempo y la vergüenza juegan en contra.",
+        "choices": [
+          "في رأيي، إنك تتعلم لغة وإنت كبير أسهل من وإنت صغير، لأن الوقت والحساسية بيلعبوا ضدك.",
+          "في رأيي، إنك تتعلم لغة وإنت كبير أصعب من وإنت صغير، لأن الوقت والحساسية بيلعبوا ضدك.",
+          "في رأيي، التعليم المفروض يبقى مجاني، لأن من غيره أي مجتمع مش هيقدر يتقدم بجد.",
+          "في رأيي، إنك تتعلم لغة وإنت كبير أصعب من وإنت صغير، لأن الوقت والحساسية بيساعدوك."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day05",
+        "sourceSentenceId": "es-b1-day05-s01",
+        "explanationAr": "«En mi opinión, aprender un idioma de adulto es más difícil que de niño, ya que el tiempo y la vergüenza juegan en contra.» معناها إنه شايف إن التعلم وإنت كبير أصعب، وإن الوقت والحساسية ضدك مش معاك."
+      },
+      {
+        "id": "es-b1-day05-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "No estoy de acuerdo con esa idea porque, ____ suena bien, en la práctica cuesta mucho dinero.",
+        "sentenceEs": "No estoy de acuerdo con esa idea porque, ____ suena bien, en la práctica cuesta mucho dinero.",
+        "choices": [
+          "aunque",
+          "mientras",
+          "sino",
+          "además"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day05",
+        "sourceSentenceId": "es-b1-day05-s04",
+        "explanationAr": "«No estoy de acuerdo con esa idea porque, aunque suena bien, en la práctica cuesta mucho dinero.» — الكلمة الصحيحة هي «aunque» لأنها بتربط التنازل: الفكرة حلوة في الكلام بس غالية على الأرض."
+      },
+      {
+        "id": "es-b1-day05-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Para mí, el mayor problema no es el precio sino la calidad, y eso casi nadie lo quiere admitir.",
+        "sentenceEs": "Para mí, el mayor problema no es el precio sino la calidad, y eso casi nadie lo quiere admitir.",
+        "choices": [
+          "بالنسبالي، أكبر مشكلة هي السعر، لكن الجودة، وده تقريبًا محدش عايز يعترف بيه.",
+          "أنا شايف إن المواصلات العامة في مدينتنا كويسة جدًا، مع إن بالليل مفيش أتوبيسات تقريبًا.",
+          "بالنسبالي، أكبر مشكلة مش السعر، لكن الجودة، وده تقريبًا محدش عايز يعترف بيه.",
+          "بالنسبالي، أكبر مشكلة مش السعر، لكن الجودة، وده الكل عايز يعترف بيه."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day05",
+        "sourceSentenceId": "es-b1-day05-s06",
+        "explanationAr": "«Para mí, el mayor problema no es el precio sino la calidad, y eso casi nadie lo quiere admitir.» معناها إن المشكلة مش السعر لكن الجودة، وتقريبًا محدش عايز يعترف بكده."
+      },
+      {
+        "id": "es-b1-day05-q04",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "En mi opinión, la educación debería ser gratuita, ya que sin ella ____ sociedad puede avanzar de verdad.",
+        "sentenceEs": "En mi opinión, la educación debería ser gratuita, ya que sin ella ____ sociedad puede avanzar de verdad.",
+        "choices": [
+          "alguna",
+          "ninguna",
+          "ninguno",
+          "algunos"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day05",
+        "sourceSentenceId": "es-b1-day05-s08",
+        "explanationAr": "«En mi opinión, la educación debería ser gratuita, ya que sin ella ninguna sociedad puede avanzar de verdad.» — الكلمة الصحيحة هي «ninguna» لأنها مؤنثة مفردة زي «sociedad» وبعد «sin» بنستخدم النفي."
+      },
+      {
+        "id": "es-b1-day05-q05",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Creo que tienes razón en lo básico, aunque yo lo diría de otra manera y con menos exageración.",
+        "sentenceEs": "Creo que tienes razón en lo básico, aunque yo lo diría de otra manera y con menos exageración.",
+        "choices": [
+          "أنا شايف إنك غلط في الأساس، مع إني كنت هقولها بطريقة تانية وبمبالغة أقل.",
+          "أنا شايف إنك صح في الأساس، مع إني كنت هقولها بنفس الطريقة وبمبالغة أقل.",
+          "أنا موافق معاك تمامًا، لأن محدش كان شرح المشكلة بالوضوح ده قبل كده.",
+          "أنا شايف إنك صح في الأساس، مع إني كنت هقولها بطريقة تانية وبمبالغة أقل."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day05",
+        "sourceSentenceId": "es-b1-day05-s10",
+        "explanationAr": "«Creo que tienes razón en lo básico, aunque yo lo diría de otra manera y con menos exageración.» معناها إنه مقتنع إنه صح في الأساس، بس هو كان هيقولها بطريقة تانية وبمبالغة أقل."
+      }
+    ],
+    "es-b1-day07": [
+      {
+        "id": "es-b1-day07-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Dentro de cinco años quiero estar viviendo en una ciudad más pequeña, con menos ruido y más tiempo para mí.",
+        "sentenceEs": "Dentro de cinco años quiero estar viviendo en una ciudad más pequeña, con menos ruido y más tiempo para mí.",
+        "choices": [
+          "بعد خمس سنين عايز أكون عايش في مدينة أصغر، بصوت أقل ووقت أكتر لنفسي.",
+          "بعد خمس سنين عايز أكون عايش في مدينة أكبر، بصوت أقل ووقت أكتر لنفسي.",
+          "بعد سنتين عايز أكون عايش في مدينة أصغر، بصوت أقل ووقت أكتر لنفسي.",
+          "مش عارف هكون فين بعد خمس سنين، بس عارف إن لما أوصل هناك، هكون عايز أتعلم حاجة جديدة."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day07",
+        "sourceSentenceId": "es-b1-day07-s01",
+        "explanationAr": "«Dentro de cinco años quiero estar viviendo en una ciudad más pequeña, con menos ruido y más tiempo para mí.» معناها إنه بعد خمس سنين عايز يعيش في مدينة أصغر، مش أكبر ولا بعد سنتين."
+      },
+      {
+        "id": "es-b1-day07-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Cuando ____ más experiencia, pediré un puesto con más responsabilidad, aunque eso signifique viajar más cada mes.",
+        "sentenceEs": "Cuando ____ más experiencia, pediré un puesto con más responsabilidad, aunque eso signifique viajar más cada mes.",
+        "choices": [
+          "tenga",
+          "tengo",
+          "tendré",
+          "tuviera"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day07",
+        "sourceSentenceId": "es-b1-day07-s03",
+        "explanationAr": "«Cuando tenga más experiencia, pediré un puesto con más responsabilidad, aunque eso signifique viajar más cada mes.» — الكلمة الصحيحة هي «tenga» لأن بعد «cuando» اللي بتتكلم عن المستقبل بنستخدم الصيغة الشرطية مش المضارع."
+      },
+      {
+        "id": "es-b1-day07-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "El año que viene voy a pasar tres meses en Valencia, y cuando vuelva, hablaré español mucho mejor.",
+        "sentenceEs": "El año que viene voy a pasar tres meses en Valencia, y cuando vuelva, hablaré español mucho mejor.",
+        "choices": [
+          "السنة الجاية هقعد تلات شهور في فالنسيا، ولما أرجع هتكلم إسباني زي ما أنا.",
+          "السنة الجاية هقعد تلات شهور في فالنسيا، ولما أرجع هتكلم إسباني أحسن بكتير.",
+          "السنة الجاية هقعد شهرين في فالنسيا، ولما أرجع هتكلم إسباني أحسن بكتير.",
+          "هبدأ كورس تصوير في يناير، ولما أخلصه، هعمل معرض بأحسن صوري."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day07",
+        "sourceSentenceId": "es-b1-day07-s05",
+        "explanationAr": "«El año que viene voy a pasar tres meses en Valencia, y cuando vuelva, hablaré español mucho mejor.» معناها إنه هقعد تلات شهور في فالنسيا وهيرجع يتكلم إسباني أحسن بكتير، مش شهرين."
+      },
+      {
+        "id": "es-b1-day07-q04",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Dentro de cinco años espero hablar tres idiomas, y cuando pueda, estudiaré el ____ sin prisa y con calma.",
+        "sentenceEs": "Dentro de cinco años espero hablar tres idiomas, y cuando pueda, estudiaré el ____ sin prisa y con calma.",
+        "choices": [
+          "cuarta",
+          "cuatro",
+          "cuarto",
+          "cuartos"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day07",
+        "sourceSentenceId": "es-b1-day07-s07",
+        "explanationAr": "«Dentro de cinco años espero hablar tres idiomas, y cuando pueda, estudiaré el cuarto sin prisa y con calma.» — الكلمة الصحيحة هي «cuarto» لأنها صفة للغة الرابعة ومطابقة لـ«idioma» المذكر، مش الرقم «cuatro»."
+      },
+      {
+        "id": "es-b1-day07-q05",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Voy a seguir estudiando inglés, porque cuando consiga el certificado, podré trabajar en otro país con sueldos mejores.",
+        "sentenceEs": "Voy a seguir estudiando inglés, porque cuando consiga el certificado, podré trabajar en otro país con sueldos mejores.",
+        "choices": [
+          "هكمل دراسة إنجليزي، لأن لما أخد الشهادة، هقدر أشتغل في نفس البلد برواتب أحسن.",
+          "يعجبني أعيش قريب من عيلتي، خصوصًا لما والديّا يحتاجوا مساعدة أكتر من دلوقتي.",
+          "هكمل دراسة إنجليزي، لأن لما أخد الشهادة، هقدر أشتغل في بلد تاني برواتب أحسن.",
+          "هبطل دراسة إنجليزي، لأن لما أخد الشهادة، هقدر أشتغل في بلد تاني برواتب أحسن."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day07",
+        "sourceSentenceId": "es-b1-day07-s09",
+        "explanationAr": "«Voy a seguir estudiando inglés, porque cuando consiga el certificado, podré trabajar en otro país con sueldos mejores.» معناها إنه هيكمل دراسة الإنجليزي عشان لما ياخد الشهادة يشتغل في بلد تاني، مش إنه هيبطل."
+      }
+    ],
+    "es-b1-day08": [
+      {
+        "id": "es-b1-day08-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Si yo fuera tú, empezaría el curso ahora, porque te conviene tener el certificado antes del verano.",
+        "sentenceEs": "Si yo fuera tú, empezaría el curso ahora, porque te conviene tener el certificado antes del verano.",
+        "choices": [
+          "لو كنت مكانك، كنت هبدأ الكورس دلوقتي، لأن الأفضل ليك تبقى معاك الشهادة بعد الصيف.",
+          "لو كنت مكانك، كنت هأجل الكورس دلوقتي، لأن الأفضل ليك تبقى معاك الشهادة قبل الصيف.",
+          "لو كنت مكانك، كنت هبدأ الكورس دلوقتي، لأن الأفضل ليك تبقى معاك الشهادة قبل الصيف.",
+          "في الآخر القرار قرارك، وأنا كنت عايز أقولك بس أنا كنت هعمل إيه مكانك."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day08",
+        "sourceSentenceId": "es-b1-day08-s01",
+        "explanationAr": "«Si yo fuera tú, empezaría el curso ahora, porque te conviene tener el certificado antes del verano.» معناها إنه بينصحه يبدأ الكورس دلوقتي عشان الشهادة تبقى معاه قبل الصيف، مش بعديه."
+      },
+      {
+        "id": "es-b1-day08-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Lo mejor sería hablar con tu jefe esta semana, antes de que se ____ por otra persona.",
+        "sentenceEs": "Lo mejor sería hablar con tu jefe esta semana, antes de que se ____ por otra persona.",
+        "choices": [
+          "entere",
+          "entera",
+          "enterará",
+          "enteró"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day08",
+        "sourceSentenceId": "es-b1-day08-s02",
+        "explanationAr": "«Lo mejor sería hablar con tu jefe esta semana, antes de que se entere por otra persona.» — الكلمة الصحيحة هي «entere» لأن بعد «antes de que» بنستخدم الصيغة الشرطية مش المستقبل."
+      },
+      {
+        "id": "es-b1-day08-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Te recomiendo que hables con alguien que ya haya hecho ese viaje, porque ahorrarás tiempo y dinero.",
+        "sentenceEs": "Te recomiendo que hables con alguien que ya haya hecho ese viaje, porque ahorrarás tiempo y dinero.",
+        "choices": [
+          "أنصحك تكلم حد هيعمل السفرة دي بعدين، لأنك هتوفر وقت وفلوس.",
+          "أنصحك تكلم حد عمل السفرة دي قبل كده، لأنك هتوفر وقت وفلوس.",
+          "أنصحك تكلم حد عمل السفرة دي قبل كده، لأنك هتصرف وقت وفلوس.",
+          "لو عايز تتغير بجد، ابدأ بالحاجات الصغيرة مش بأكبر قرار."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day08",
+        "sourceSentenceId": "es-b1-day08-s04",
+        "explanationAr": "«Te recomiendo que hables con alguien que ya haya hecho ese viaje, porque ahorrarás tiempo y dinero.» معناها إنه ينصحه يكلم حد عمل السفرة دي قبل كده عشان يوفر وقت وفلوس، مش يصرفهم."
+      },
+      {
+        "id": "es-b1-day08-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Yo en tu lugar lo intentaría una vez más, y si no funciona, buscaría otra cosa sin culpa.",
+        "sentenceEs": "Yo en tu lugar lo intentaría una vez más, y si no funciona, buscaría otra cosa sin culpa.",
+        "choices": [
+          "أنا مكانك كنت هجرب مرة كمان، ولو مشتغلش، هستنى حاجة تانية من غير ما أحس بذنب.",
+          "أنا مكانك كنت هجرب مرة كمان، ولو مشتغلش، هدور على حاجة تانية وأحس بذنب.",
+          "ما تجرب أسبوع قبل ما تقرر؟ كده هتشوف إذا كان الشغل عاجبك بجد ولا لأ.",
+          "أنا مكانك كنت هجرب مرة كمان، ولو مشتغلش، هدور على حاجة تانية من غير ما أحس بذنب."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day08",
+        "sourceSentenceId": "es-b1-day08-s07",
+        "explanationAr": "«Yo en tu lugar lo intentaría una vez más, y si no funciona, buscaría otra cosa sin culpa.» معناها إنه كان هيجرب مرة كمان ولو مشتغلش يدور على حاجة تانية من غير إحساس بالذنب."
+      },
+      {
+        "id": "es-b1-day08-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Si te ____, yo puedo acompañarte el primer día, así no entras solo a esa reunión tan grande.",
+        "sentenceEs": "Si te ____, yo puedo acompañarte el primer día, así no entras solo a esa reunión tan grande.",
+        "choices": [
+          "sirves",
+          "sirve",
+          "sirva",
+          "servirá"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day08",
+        "sourceSentenceId": "es-b1-day08-s09",
+        "explanationAr": "«Si te sirve, yo puedo acompañarte el primer día, así no entras solo a esa reunión tan grande.» — الكلمة الصحيحة هي «sirve» لأن بعد «si» الشرطية بنستخدم المضارع العادي."
+      }
+    ],
+    "es-b1-day09": [
+      {
+        "id": "es-b1-day09-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Buenos días, ¿podría decirme a qué hora abre la oficina de atención al cliente?",
+        "sentenceEs": "Buenos días, ¿podría decirme a qué hora abre la oficina de atención al cliente?",
+        "choices": [
+          "صباح الخير، ممكن حضرتك تقولي مكتب خدمة العملاء بيفتح الساعة كام؟",
+          "صباح الخير، ممكن حضرتك تقولي مكتب خدمة العملاء بيقفل الساعة كام؟",
+          "تيتا بتكلمني بحضرتك لما بتزعل مني، وده بيضحكني جدًا.",
+          "مساء الخير، ممكن حضرتك تقولي مكتب خدمة العملاء بيفتح الساعة كام؟"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day09",
+        "sourceSentenceId": "es-b1-day09-s01",
+        "explanationAr": "«Buenos días, ¿podría decirme a qué hora abre la oficina de atención al cliente?» معناها إنه بيسأل بأدب مكتب خدمة العملاء بيفتح الساعة كام، مش بيقفل."
+      },
+      {
+        "id": "es-b1-day09-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Cuando entré en la empresa, todos me ____ de usted y me costó acostumbrarme.",
+        "sentenceEs": "Cuando entré en la empresa, todos me ____ de usted y me costó acostumbrarme.",
+        "choices": [
+          "trataron",
+          "tratan",
+          "trataban",
+          "tratarían"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day09",
+        "sourceSentenceId": "es-b1-day09-s03",
+        "explanationAr": "«Cuando entré en la empresa, todos me trataban de usted y me costó acostumbrarme.» — الكلمة الصحيحة هي «trataban» لأنها بتحكي عن عادة مستمرة في الماضي."
+      },
+      {
+        "id": "es-b1-day09-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "¿Usted cree que debería hablar con él antes de mandar el informe?",
+        "sentenceEs": "¿Usted cree que debería hablar con él antes de mandar el informe?",
+        "choices": [
+          "حضرتك شايف إني لازم أتكلم معاه بعد ما أبعت التقرير؟",
+          "حضرتك شايف إني لازم أتكلم معاه قبل ما أبعت التقرير؟",
+          "حضرتك شايف إني مش لازم أتكلم معاه قبل ما أبعت التقرير؟",
+          "لو مش عارف الشخص كويس، ابدأ بحضرتك واستنى لما يقولك قولي إنت."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day09",
+        "sourceSentenceId": "es-b1-day09-s05",
+        "explanationAr": "«¿Usted cree que debería hablar con él antes de mandar el informe?» معناها إنه بيسأل حضرته إذا كان لازم يتكلم معاه قبل ما يبعت التقرير، مش بعده."
+      },
+      {
+        "id": "es-b1-day09-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "En España es normal tutear a los clientes jóvenes, pero en una tienda antigua todavía usan usted.",
+        "sentenceEs": "En España es normal tutear a los clientes jóvenes, pero en una tienda antigua todavía usan usted.",
+        "choices": [
+          "في إسبانيا عادي إنك تقول إنت للعميل الشاب، بس في دكان قديم بقوا بيقولوا حضرتك.",
+          "في إسبانيا مش عادي إنك تقول إنت للعميل الشاب، بس في دكان قديم لسه بيقولوا حضرتك.",
+          "في إسبانيا عادي إنك تقول إنت للعميل الشاب، بس في دكان قديم لسه بيقولوا حضرتك.",
+          "مع الزمايل اللي في سني بقلب على إنت على طول، بس مع المدير مش بجرؤ."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day09",
+        "sourceSentenceId": "es-b1-day09-s07",
+        "explanationAr": "«En España es normal tutear a los clientes jóvenes, pero en una tienda antigua todavía usan usted.» معناها إن «إنت» عادي مع العميل الشاب، بس الدكان القديم لسه بيقولوا «حضرتك»."
+      },
+      {
+        "id": "es-b1-day09-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Le agradezco mucho su ayuda; sin usted no habría terminado el trámite a ____.",
+        "sentenceEs": "Le agradezco mucho su ayuda; sin usted no habría terminado el trámite a ____.",
+        "choices": [
+          "tiempos",
+          "tiempo",
+          "vez",
+          "hora"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day09",
+        "sourceSentenceId": "es-b1-day09-s09",
+        "explanationAr": "«Le agradezco mucho su ayuda; sin usted no habría terminado el trámite a tiempo.» — الكلمة الصحيحة هي «tiempo» لأن التعبير هو «a tiempo» يعني في الوقت بالظبط."
+      }
+    ],
+    "es-b1-day01": [
+      {
+        "id": "es-b1-day01-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Cuando era niño, vivía con mi familia en una casa pequeña cerca del mar, y todos los días caminaba media hora hasta la escuela.",
+        "sentenceEs": "Cuando era niño, vivía con mi familia en una casa pequeña cerca del mar, y todos los días caminaba media hora hasta la escuela.",
+        "choices": [
+          "لما كنت صغير، كنت عايش مع عيلتي في بيت صغير بعيد عن البحر، وكل يوم كنت بمشي نص ساعة للمدرسة.",
+          "لما كنت صغير، كنت عايش مع عيلتي في بيت صغير جنب البحر، وكل يوم كنت بمشي نص ساعة للمدرسة.",
+          "لما كنت صغير، كنت عايش مع عيلتي في بيت صغير جنب البحر، وكل يوم كنت بمشي ساعة للمدرسة.",
+          "في صيف من السنين دي، أبويا لقى شغل في المدينة، فانتقلنا وكل حاجة اتغيرت فجأة."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day01",
+        "sourceSentenceId": "es-b1-day01-s01",
+        "explanationAr": "«Cuando era niño, vivía con mi familia en una casa pequeña cerca del mar, y todos los días caminaba media hora hasta la escuela.» معناها إن البيت كان جنب البحر وإنه كان بيمشي نص ساعة للمدرسة، مش ساعة."
+      },
+      {
+        "id": "es-b1-day01-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "De joven estudiaba por las tardes y ____ los fines de semana, porque quería ahorrar para un curso de inglés.",
+        "sentenceEs": "De joven estudiaba por las tardes y ____ los fines de semana, porque quería ahorrar para un curso de inglés.",
+        "choices": [
+          "trabajaba",
+          "trabajé",
+          "trabajaría",
+          "trabaja"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day01",
+        "sourceSentenceId": "es-b1-day01-s03",
+        "explanationAr": "«De joven estudiaba por las tardes y trabajaba los fines de semana, porque quería ahorrar para un curso de inglés.» — الكلمة الصحيحة هي «trabajaba» لأنها عادة متكررة في الماضي زي «estudiaba»."
+      },
+      {
+        "id": "es-b1-day01-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Aquella vez no tenía dinero suficiente, así que caminé dos horas hasta la oficina y llegué empapado.",
+        "sentenceEs": "Aquella vez no tenía dinero suficiente, así que caminé dos horas hasta la oficina y llegué empapado.",
+        "choices": [
+          "المرة دي كان معايا فلوس كفاية، فمشيت ساعتين للشركة ووصلت مبلول.",
+          "المرة دي ماكانش معايا فلوس كفاية، فمشيت نص ساعة للشركة ووصلت مبلول.",
+          "المرة دي ماكانش معايا فلوس كفاية، فمشيت ساعتين للشركة ووصلت مبلول.",
+          "في صباح يوم وأنا مستني الأتوبيس، شفت إعلان شغل غيّر مسار السنة دي كلها."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day01",
+        "sourceSentenceId": "es-b1-day01-s06",
+        "explanationAr": "«Aquella vez no tenía dinero suficiente, así que caminé dos horas hasta la oficina y llegué empapado.» معناها إنه ماكانش معاه فلوس كفاية فمشي ساعتين، مش نص ساعة."
+      },
+      {
+        "id": "es-b1-day01-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Antes hablaba muy poco en público, pero ahora me gusta explicar las cosas con calma y escuchar otras opiniones.",
+        "sentenceEs": "Antes hablaba muy poco en público, pero ahora me gusta explicar las cosas con calma y escuchar otras opiniones.",
+        "choices": [
+          "زمان كنت باتكلم كتير جدًا قدام الناس، بس دلوقتي بحب أشرح الحاجات بهدوء وأسمع رأي غيري.",
+          "زمان كنت باتكلم قليل جدًا قدام الناس، بس دلوقتي مش بحب أشرح الحاجات بهدوء وأسمع رأي غيري.",
+          "كانت فترة صعبة، بس اتعلمت أحل مشاكلي، والنهارده عارف إن المجهود دا كان يستاهل.",
+          "زمان كنت باتكلم قليل جدًا قدام الناس، بس دلوقتي بحب أشرح الحاجات بهدوء وأسمع رأي غيري."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day01",
+        "sourceSentenceId": "es-b1-day01-s08",
+        "explanationAr": "«Antes hablaba muy poco en público, pero ahora me gusta explicar las cosas con calma y escuchar otras opiniones.» معناها إنه زمان كان بيتكلم قليل، ودلوقتي بقى بيحب يشرح بهدوء ويسمع رأي غيره."
+      },
+      {
+        "id": "es-b1-day01-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Fue una época difícil, pero aprendí a ____ mis problemas y hoy sé que aquel esfuerzo valió la pena.",
+        "sentenceEs": "Fue una época difícil, pero aprendí a ____ mis problemas y hoy sé que aquel esfuerzo valió la pena.",
+        "choices": [
+          "resolvía",
+          "resolver",
+          "resolví",
+          "resuelvo"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day01",
+        "sourceSentenceId": "es-b1-day01-s10",
+        "explanationAr": "«Fue una época difícil, pero aprendí a resolver mis problemas y hoy sé que aquel esfuerzo valió la pena.» — الكلمة الصحيحة هي «resolver» لأن بعد «aprendí a» بييجي المصدر."
+      }
+    ],
+    "es-b1-day06": [
+      {
+        "id": "es-b1-day06-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Oye, tengo que contarte algo: he decidido dejar el trabajo y buscar algo que me guste de verdad.",
+        "sentenceEs": "Oye, tengo que contarte algo: he decidido dejar el trabajo y buscar algo que me guste de verdad.",
+        "choices": [
+          "اسمع، لازم أحكيلك حاجة: قررت أسيب الشغل وأدور على حاجة بحبها بجد.",
+          "اسمع، لازم أحكيلك حاجة: قررت أسيب الشغل وأدور على حاجة بتجيب فلوس أكتر.",
+          "اسمع، لازم أحكيلك حاجة: قررت أسيب الشغل وأقعد في البيت فترة.",
+          "وإنت؟ عمرك ما فكرت تسيب شغلك وتعمل حاجة تانية خالص، حتى لو كانت مجنونة؟"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day06",
+        "sourceSentenceId": "es-b1-day06-s01",
+        "explanationAr": "«Oye, tengo que contarte algo: he decidido dejar el trabajo y buscar algo que me guste de verdad.» معناها إنه قرر يسيب الشغل ويدور على حاجة بيحبها بجد، مش حاجة بفلوس أكتر."
+      },
+      {
+        "id": "es-b1-day06-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Lo peor ya lo he pensado: volver a ____ trabajo en tres meses con menos dinero y más prisa.",
+        "sentenceEs": "Lo peor ya lo he pensado: volver a ____ trabajo en tres meses con menos dinero y más prisa.",
+        "choices": [
+          "busco",
+          "buscando",
+          "buscar",
+          "buscaba"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day06",
+        "sourceSentenceId": "es-b1-day06-s09",
+        "explanationAr": "«Lo peor ya lo he pensado: volver a buscar trabajo en tres meses con menos dinero y más prisa.» — الكلمة الصحيحة هي «buscar» لأن بعد «volver a» بييجي المصدر."
+      },
+      {
+        "id": "es-b1-day06-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Sí, y eso me tranquiliza más que si me hubieras dicho que sí a todo sin pensar.",
+        "sentenceEs": "Sí, y eso me tranquiliza más que si me hubieras dicho que sí a todo sin pensar.",
+        "choices": [
+          "أيوه، وده بيقلقني أكتر من إنك تقولي أيوه على كل حاجة من غير ما تفكر.",
+          "أيوه، وده بيطمني أكتر من إنك تقولي أيوه على كل حاجة من غير ما تفكر.",
+          "أيوه، وده بيطمني أكتر من إنك تقولي لأ على كل حاجة من غير ما تفكر.",
+          "يبقى إحنا متفقين في المهم، مع إننا مش متفقين في القرار نفسه، وده عادي."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day06",
+        "sourceSentenceId": "es-b1-day06-s17",
+        "explanationAr": "«Sí, y eso me tranquiliza más que si me hubieras dicho que sí a todo sin pensar.» معناها إن كلامه الصريح طمّنها أكتر من إنه يقول أيوه على كل حاجة، مش إنه قلّقها."
+      },
+      {
+        "id": "es-b1-day06-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Estoy de acuerdo, y por eso no te estoy diciendo que lo hagas tú, solo que lo pienses.",
+        "sentenceEs": "Estoy de acuerdo, y por eso no te estoy diciendo que lo hagas tú, solo que lo pienses.",
+        "choices": [
+          "موافقة، وعشان كده أنا بقولك اعملها إنت، بقولك فكر فيها بس.",
+          "موافقة، وعشان كده أنا مش بقولك اعملها إنت، بقولك ماتفكرش فيها خالص.",
+          "موافقة، وعشان كده أنا مش بقولك اعملها إنت، بقولك فكر فيها بس.",
+          "ده كفاية بالنسبالي، أنا مش عايزة أقنعك بحاجة، عايزة أسمع رأي تاني بجد."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day06",
+        "sourceSentenceId": "es-b1-day06-s25",
+        "explanationAr": "«Estoy de acuerdo, y por eso no te estoy diciendo que lo hagas tú, solo que lo pienses.» معناها إنها موافقة بس مش بتقوله يعملها، بتقوله يفكر فيها بس."
+      },
+      {
+        "id": "es-b1-day06-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Me parece perfecto, pero ____ yo, que hoy soy la que cambia de trabajo y la que tiene ahorros.",
+        "sentenceEs": "Me parece perfecto, pero ____ yo, que hoy soy la que cambia de trabajo y la que tiene ahorros.",
+        "choices": [
+          "invita",
+          "invité",
+          "invitaba",
+          "invito"
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day06",
+        "sourceSentenceId": "es-b1-day06-s35",
+        "explanationAr": "«Me parece perfecto, pero invito yo, que hoy soy la que cambia de trabajo y la que tiene ahorros.» — الكلمة الصحيحة هي «invito» لأن اللي بيتكلم هو اللي هيعزم، والفعل لازم يبقى مع «yo»."
+      }
+    ],
+    "es-b1-day10": [
+      {
+        "id": "es-b1-day10-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Me dijo que estaba cansada de pagar tanto y que se mudaba al barrio de al lado.",
+        "sentenceEs": "Me dijo que estaba cansada de pagar tanto y que se mudaba al barrio de al lado.",
+        "choices": [
+          "قالت لي إنها تعبت من إنها تدفع كتير وإنها هتنقل لحي بعيد.",
+          "قالت لي إنها تعبت من إنها تدفع كتير وإنها هتنقل للحي اللي جنبه.",
+          "قالت لي إنها مبسوطة إنها تدفع كتير وإنها هتنقل للحي اللي جنبه.",
+          "كمان شرحت لي إن أختها هتساعدها في النقلة آخر الأسبوع."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day10",
+        "sourceSentenceId": "es-b1-day10-s02",
+        "explanationAr": "«Me dijo que estaba cansada de pagar tanto y que se mudaba al barrio de al lado.» معناها إنها تعبت من الإيجار الغالي وهتنقل للحي اللي جنبه، مش لحي بعيد."
+      },
+      {
+        "id": "es-b1-day10-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Le pregunté si ____ encontrado algo más barato, y me contestó que sí, pero más pequeño.",
+        "sentenceEs": "Le pregunté si ____ encontrado algo más barato, y me contestó que sí, pero más pequeño.",
+        "choices": [
+          "ha",
+          "habrá",
+          "había",
+          "hubiera"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day10",
+        "sourceSentenceId": "es-b1-day10-s03",
+        "explanationAr": "«Le pregunté si había encontrado algo más barato, y me contestó que sí, pero más pequeño.» — الكلمة الصحيحة هي «había» لأن الكلام المنقول في الماضي بيرجع خطوة للورا."
+      },
+      {
+        "id": "es-b1-day10-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "No sé si es verdad, pero me aseguró que ya tenía las llaves.",
+        "sentenceEs": "No sé si es verdad, pero me aseguró que ya tenía las llaves.",
+        "choices": [
+          "مش عارف لو ده صح، بس أكدت لي إنها بقت معاها المفاتيح.",
+          "مش عارف لو ده صح، بس أكدت لي إنها لسه مامعاهاش المفاتيح.",
+          "عارف إن ده صح، بس أكدت لي إنها بقت معاها المفاتيح.",
+          "هي سألت لو هنشوف بعض السبت، وأنا قلت لها إني لسه مش عارف."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day10",
+        "sourceSentenceId": "es-b1-day10-s05",
+        "explanationAr": "«No sé si es verdad, pero me aseguró que ya tenía las llaves.» معناها إنه مش متأكد بس هي أكدت إن المفاتيح بقت معاها، مش لسه مامعاهاش."
+      },
+      {
+        "id": "es-b1-day10-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Cuando le conté a mi madre lo que Marta me había dicho, se quedó sorprendida.",
+        "sentenceEs": "Cuando le conté a mi madre lo que Marta me había dicho, se quedó sorprendida.",
+        "choices": [
+          "لما حكيت لأمي اللي مارتا كانت قالته لي، ضحكت.",
+          "لما حكيت لأبويا اللي مارتا كانت قالته لي، اتصدمت.",
+          "امبارح اتكلمت مع مارتا وقالت لي إنها سابت الشقة اللي في وسط البلد.",
+          "لما حكيت لأمي اللي مارتا كانت قالته لي، اتصدمت."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day10",
+        "sourceSentenceId": "es-b1-day10-s07",
+        "explanationAr": "«Cuando le conté a mi madre lo que Marta me había dicho, se quedó sorprendida.» معناها إن أمه اتصدمت لما حكيت لها كلام مارتا، مش ضحكت."
+      },
+      {
+        "id": "es-b1-day10-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "En el trabajo dijeron que el lunes habría una ____ importante, y después la cancelaron.",
+        "sentenceEs": "En el trabajo dijeron que el lunes habría una ____ importante, y después la cancelaron.",
+        "choices": [
+          "reuniones",
+          "reunión",
+          "reunido",
+          "reunir"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day10",
+        "sourceSentenceId": "es-b1-day10-s09",
+        "explanationAr": "«En el trabajo dijeron que el lunes habría una reunión importante, y después la cancelaron.» — الكلمة الصحيحة هي «reunión» لأن بعد «una» بنحتاج اسم مفرد."
+      }
+    ],
+    "es-b1-day11": [
+      {
+        "id": "es-b1-day11-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Primero busqué trabajo cerca de casa; luego, cuando no salió nada, empecé a mirar en otras ciudades.",
+        "sentenceEs": "Primero busqué trabajo cerca de casa; luego, cuando no salió nada, empecé a mirar en otras ciudades.",
+        "choices": [
+          "الأول دورت على شغل قريب من البيت؛ بعدين لما مفيش حاجة طلعت، بدأت أدور في مدن تانية.",
+          "الأول دورت على شغل قريب من البيت؛ بعدين لما مفيش حاجة طلعت، بطّلت أدور في مدن تانية.",
+          "الأول دورت على شغل بعيد عن البيت؛ بعدين لما مفيش حاجة طلعت، بدأت أدور في مدن تانية.",
+          "باختصار: الأول أوفّر، بعدين أنقل، وفي الآخر أدور على حاجة ثابتة."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day11",
+        "sourceSentenceId": "es-b1-day11-s01",
+        "explanationAr": "«Primero busqué trabajo cerca de casa; luego, cuando no salió nada, empecé a mirar en otras ciudades.» معناها إنه بدأ يدور قريب من البيت وبعدين لما مفيش حاجة طلعت وسّع لمدن تانية، مش بطّل."
+      },
+      {
+        "id": "es-b1-day11-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing words.",
+        "promptAr": "أكمل الجملة بالكلمتين الناقصتين.",
+        "sentenceEn": "No estudié idiomas de pequeño; ____ ahora me cuesta tanto hablar en público.",
+        "sentenceEs": "No estudié idiomas de pequeño; ____ ahora me cuesta tanto hablar en público.",
+        "choices": [
+          "sin embargo",
+          "por eso",
+          "por ejemplo",
+          "en cambio"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day11",
+        "sourceSentenceId": "es-b1-day11-s03",
+        "explanationAr": "«No estudié idiomas de pequeño; por eso ahora me cuesta tanto hablar en público.» — التعبير الصحيح هو «por eso» لأنها بتربط السبب بالنتيجة: مادرسش لغات، وعشان كده بقى صعب عليه."
+      },
+      {
+        "id": "es-b1-day11-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Primero pensé que era una tontería; después, sin embargo, le vi el sentido.",
+        "sentenceEs": "Primero pensé que era una tontería; después, sin embargo, le vi el sentido.",
+        "choices": [
+          "الأول افتكرت إنها حاجة مهمة؛ بعدين بس شفت فيها معنى.",
+          "الأول افتكرت إنها حاجة تافهة؛ بعدين بس ماشفتش فيها معنى.",
+          "الأول افتكرت إنها حاجة تافهة؛ بعدين بس شفت فيها معنى.",
+          "من ناحية نفسي أغيّر الشغل؛ من ناحية تانية مش عايز أخسر الاستقرار."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day11",
+        "sourceSentenceId": "es-b1-day11-s06",
+        "explanationAr": "«Primero pensé que era una tontería; después, sin embargo, le vi el sentido.» معناها إنه الأول شافها تافهة وبعدين لقي فيها معنى، مش إنه مالقاش."
+      },
+      {
+        "id": "es-b1-day11-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Total que, después de tantas vueltas, nos quedamos con la primera opción.",
+        "sentenceEs": "Total que, después de tantas vueltas, nos quedamos con la primera opción.",
+        "choices": [
+          "الحاصل إننا بعد كل اللف والدوران رجعنا لاختيار تاني.",
+          "الحاصل إننا بعد كل اللف والدوران رجعنا لأول اختيار.",
+          "الحاصل إننا بعد كل اللف والدوران سبنا أول اختيار.",
+          "كان في زحمة كتير في الطابور، فقررنا نرجع بعد الضهر."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day11",
+        "sourceSentenceId": "es-b1-day11-s08",
+        "explanationAr": "«Total que, después de tantas vueltas, nos quedamos con la primera opción.» معناها إنهم بعد لف كتير رجعوا لأول اختيار، مش سابوه."
+      },
+      {
+        "id": "es-b1-day11-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "En resumen: primero ____, luego me mudo y por último busco algo fijo.",
+        "sentenceEs": "En resumen: primero ____, luego me mudo y por último busco algo fijo.",
+        "choices": [
+          "ahorré",
+          "ahorraré",
+          "ahorra",
+          "ahorro"
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day11",
+        "sourceSentenceId": "es-b1-day11-s10",
+        "explanationAr": "«En resumen: primero ahorro, luego me mudo y por último busco algo fijo.» — الكلمة الصحيحة هي «ahorro» لأنها معطوفة على «me mudo» و«busco» في خطة بيتكلم عنها في الحاضر."
+      }
+    ],
+    "es-b1-day12": [
+      {
+        "id": "es-b1-day12-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Yo viví dos años en el centro y te digo una cosa: no volvería.",
+        "sentenceEs": "Yo viví dos años en el centro y te digo una cosa: no volvería.",
+        "choices": [
+          "أنا عشت سنتين في وسط البلد وأقولك حاجة: ممكن أرجع تاني.",
+          "أنا عشت سنتين في وسط البلد وأقولك حاجة: مش هرجع تاني.",
+          "أنا عشت سنتين في الحي وأقولك حاجة: مش هرجع تاني.",
+          "صح، ده صحيح، بس الدوشة مش بتخليك تنام والإيجار بياكل نص المرتب."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day12",
+        "sourceSentenceId": "es-b1-day12-s02",
+        "explanationAr": "«Yo viví dos años en el centro y te digo una cosa: no volvería.» معناها إنه عاش سنتين في وسط البلد ومش ناوي يرجع تاني، مش ممكن يرجع."
+      },
+      {
+        "id": "es-b1-day12-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "No estoy de acuerdo del todo: hoy en día muchos trabajos son online y no ____ de la ciudad.",
+        "sentenceEs": "No estoy de acuerdo del todo: hoy en día muchos trabajos son online y no ____ de la ciudad.",
+        "choices": [
+          "dependen",
+          "depende",
+          "dependerán",
+          "dependerían"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day12",
+        "sourceSentenceId": "es-b1-day12-s10",
+        "explanationAr": "«No estoy de acuerdo del todo: hoy en día muchos trabajos son online y no dependen de la ciudad.» — الكلمة الصحيحة هي «dependen» لأن الفاعل جمع «muchos trabajos»."
+      },
+      {
+        "id": "es-b1-day12-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Concedido, y te reconozco que a los veinte años yo pensaba exactamente como tú.",
+        "sentenceEs": "Concedido, y te reconozco que a los veinte años yo pensaba exactamente como tú.",
+        "choices": [
+          "مسلّم، وبعترف لك إني وأنا عندي عشرين سنة كنت بفكر عكسك بالظبط.",
+          "مسلّم، وبعترف لك إني وأنا عندي تلاتين سنة كنت بفكر زيك بالظبط.",
+          "موافق، بس اعترف إن وسط البلد بيديك حاجات أكتر من غير تخطيط.",
+          "مسلّم، وبعترف لك إني وأنا عندي عشرين سنة كنت بفكر زيك بالظبط."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day12",
+        "sourceSentenceId": "es-b1-day12-s20",
+        "explanationAr": "«Concedido, y te reconozco que a los veinte años yo pensaba exactamente como tú.» معناها إنه بيعترف إنه وهو عنده عشرين سنة كان بيفكر زي كلامه بالظبط، مش عكسه."
+      },
+      {
+        "id": "es-b1-day12-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Acepto, si tú vienes un domingo al mercado y te levantas antes de las diez.",
+        "sentenceEs": "Acepto, si tú vienes un domingo al mercado y te levantas antes de las diez.",
+        "choices": [
+          "موافق، بشرط إنك تيجي السوق السبت وتصحى قبل العشرة.",
+          "موافق، بشرط إنك تيجي السوق الحد وتصحى بعد العشرة.",
+          "موافق، بشرط إنك تيجي السوق الحد وتصحى قبل العشرة.",
+          "اتفقنا، بس بشرط: تيجي تتعشى السبت وتنام."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day12",
+        "sourceSentenceId": "es-b1-day12-s28",
+        "explanationAr": "«Acepto, si tú vienes un domingo al mercado y te levantas antes de las diez.» معناها إنه موافق بشرط إنه ييجي السوق يوم الحد ويصحى قبل العشرة، مش بعدها."
+      },
+      {
+        "id": "es-b1-day12-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Y al final, si los dos tenemos razón, la ciudad es mejor por tener las dos ____.",
+        "sentenceEs": "Y al final, si los dos tenemos razón, la ciudad es mejor por tener las dos ____.",
+        "choices": [
+          "cara",
+          "caras",
+          "carro",
+          "caros"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day12",
+        "sourceSentenceId": "es-b1-day12-s31",
+        "explanationAr": "«Y al final, si los dos tenemos razón, la ciudad es mejor por tener las dos caras.» — الكلمة الصحيحة هي «caras» لأنها جمع مؤنث مع «dos»، والكلمة هنا معناها الوشين مش العربية."
+      }
+    ],
+    "es-b1-day13": [
+      {
+        "id": "es-b1-day13-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Antes de decidir, necesitaría saber si el plazo se puede ampliar una semana.",
+        "sentenceEs": "Antes de decidir, necesitaría saber si el plazo se puede ampliar una semana.",
+        "choices": [
+          "قبل ما أقرر، محتاج أعرف لو ينفع نمدّ الموعد أسبوعين.",
+          "مش هقدر ألتزم بحاجة زي دي النهارده؛ أفضل أأكدها لما أتكلم مع مديري.",
+          "قبل ما أقرر، محتاج أعرف لو ينفع نمدّ الموعد أسبوع.",
+          "فاهم إن الموضوع مستعجل، بس بالفريق اللي عندي مش هقدر أسلّمه قبل الجمعة."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day13",
+        "sourceSentenceId": "es-b1-day13-s01",
+        "explanationAr": "«Antes de decidir, necesitaría saber si el plazo se puede ampliar una semana.» — «ampliar el plazo» معناها نمدّ الموعد، و«una semana» أسبوع واحد مش أسبوعين، والكلام عن مدة مش عن فلوس."
+      },
+      {
+        "id": "es-b1-day13-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Me encantaría aceptar el proyecto, aunque esta semana ya tengo dos entregas cerradas.",
+        "sentenceEs": "Me encantaría aceptar el proyecto, aunque esta semana ya tengo dos entregas cerradas.",
+        "choices": [
+          "نفسي أقبل المشروع، بس الأسبوع الجاي عندي تسليمين مقفولين.",
+          "نفسي أقبل المشروع، بس الأسبوع ده عندي تسليمين مقفولين.",
+          "نتفق كده: أنا أسلّم المسودة الخميس وإنتوا تأكدوا لي الاثنين.",
+          "مستعد أستنى ساعة زيادة، بشرط إن الساعة دي تتحسب أوفر تايم."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day13",
+        "sourceSentenceId": "es-b1-day13-s04",
+        "explanationAr": "«Me encantaría aceptar el proyecto, aunque esta semana ya tengo dos entregas cerradas.» — «esta semana» هي الأسبوع ده مش الجاي، و«aunque» بتقول إنه عايز يقبل بس عنده تسليمين مقفولين خلاص."
+      },
+      {
+        "id": "es-b1-day13-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "¿Sería posible ____ la reunión al martes por la mañana?",
+        "sentenceEs": "¿Sería posible ____ la reunión al martes por la mañana?",
+        "choices": [
+          "cambio",
+          "cambiamos",
+          "cambiar",
+          "cambié"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day13",
+        "sourceSentenceId": "es-b1-day13-s05",
+        "explanationAr": "«¿Sería posible cambiar la reunión al martes por la mañana?» — بعد «sería posible» بنحط المصدر «cambiar»، مش صيغة مصرفية، فالإجابة هي «cambiar»."
+      },
+      {
+        "id": "es-b1-day13-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Perdona, pero esta vez tengo que decir que no: no me llega el tiempo para hacerlo bien.",
+        "sentenceEs": "Perdona, pero esta vez tengo que decir que no: no me llega el tiempo para hacerlo bien.",
+        "choices": [
+          "معلش، بس المرة دي لازم أقول لأ: الفلوس مش كفاية إني أعمله صح.",
+          "لو أدّوني يومين كمان، التقرير هيطلع أحسن بكتير ومن غير أخطاء.",
+          "لو الميزانية مش هتزيد، يبقى لازم نقلل عدد المراجعات.",
+          "معلش، بس المرة دي لازم أقول لأ: الوقت مش كفاية إني أعمله صح."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day13",
+        "sourceSentenceId": "es-b1-day13-s08",
+        "explanationAr": "«Perdona, pero esta vez tengo que decir que no: no me llega el tiempo para hacerlo bien.» — اللي مش كفاية هنا هو الوقت مش الفلوس، و«decir que no» يعني يعتذر ويرفض بأدب."
+      },
+      {
+        "id": "es-b1-day13-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Estoy dispuesto a quedarme una hora más, siempre que esa hora se ____ como extra.",
+        "sentenceEs": "Estoy dispuesto a quedarme una hora más, siempre que esa hora se ____ como extra.",
+        "choices": [
+          "cuente",
+          "cuenta",
+          "contará",
+          "contaba"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day13",
+        "sourceSentenceId": "es-b1-day13-s09",
+        "explanationAr": "«Estoy dispuesto a quedarme una hora más, siempre que esa hora se cuente como extra.» — بعد «siempre que» بنستخدم صيغة الشرط «cuente» مش المضارع العادي «cuenta»، لأن الشرط لازم يتحقق الأول."
+      }
+    ],
+    "es-b1-day14": [
+      {
+        "id": "es-b1-day14-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Llevo cinco años trabajando en atención al cliente y desde el año pasado coordino un equipo de seis personas.",
+        "sentenceEs": "Llevo cinco años trabajando en atención al cliente y desde el año pasado coordino un equipo de seis personas.",
+        "choices": [
+          "بقالي تلات سنين بشتغل في خدمة العملاء، ومن السنة اللي فاتت بنظّم فريق من ستة أشخاص.",
+          "بقالي خمس سنين بشتغل في خدمة العملاء، ومن السنة اللي فاتت بنظّم فريق من ستة أشخاص.",
+          "أدّرت مشاريع صغيرة، بس عمري ما مسكت ميزانية بالكبر ده.",
+          "لو أدّوني الفرصة، أعتقد أقدر أضيف نظام وترتيب للفريق."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day14",
+        "sourceSentenceId": "es-b1-day14-s01",
+        "explanationAr": "«Llevo cinco años trabajando en atención al cliente y desde el año pasado coordino un equipo de seis personas.» — «llevo cinco años» يعني بقاله خمس سنين مش تلاتة، و«desde el año pasado» يعني بينظّم الفريق من سنة بس."
+      },
+      {
+        "id": "es-b1-day14-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Mi punto débil es que me cuesta delegar, y estoy trabajando en eso.",
+        "sentenceEs": "Mi punto débil es que me cuesta delegar, y estoy trabajando en eso.",
+        "choices": [
+          "نقطة ضعفي إني بحب أفوّض، وبشتغل على ده.",
+          "بشوف نفسي شخص منتظم: لما أبدأ حاجة بخلصها.",
+          "نقطة ضعفي إني صعب عليّا أفوّض، وبشتغل على ده.",
+          "اتعلمت أتكلم قدام الناس من إني أدرّب الجداد كل شهر."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day14",
+        "sourceSentenceId": "es-b1-day14-s05",
+        "explanationAr": "«Mi punto débil es que me cuesta delegar, y estoy trabajando en eso.» — «me cuesta delegar» يعني صعب عليه يفوّض، مش بيحب يفوّض، و«estoy trabajando en eso» يعني بيشتغل على النقطة دي."
+      },
+      {
+        "id": "es-b1-day14-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "En mi último trabajo ____ las quejas un treinta por ciento en seis meses.",
+        "sentenceEs": "En mi último trabajo ____ las quejas un treinta por ciento en seis meses.",
+        "choices": [
+          "reducía",
+          "reduciré",
+          "reduje",
+          "reduzco"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day14",
+        "sourceSentenceId": "es-b1-day14-s03",
+        "explanationAr": "«En mi último trabajo reduje las quejas un treinta por ciento en seis meses.» — «reduje» ماضي لإنجاز خلص في شغل قديم، و«un treinta por ciento» تلاتين في المية مش تلاتة."
+      },
+      {
+        "id": "es-b1-day14-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Antes de venir he leído el informe anual de la empresa para entender sus retos.",
+        "sentenceEs": "Antes de venir he leído el informe anual de la empresa para entender sus retos.",
+        "choices": [
+          "قبل ما آجي قريت التقرير السنوي للشركة عشان أفهم التحديات.",
+          "قبل ما آجي قريت التقرير الشهري للشركة عشان أفهم التحديات.",
+          "ممكن حضرتك تقولي إيه المتوقع من اللي هياخد الوظيفة دي؟",
+          "تحت أمرك لو محتاجين أي ورق أو توصية."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day14",
+        "sourceSentenceId": "es-b1-day14-s09",
+        "explanationAr": "«Antes de venir he leído el informe anual de la empresa para entender sus retos.» — «he leído» يعني قرأ التقرير قبل المقابلة، و«informe anual» هو التقرير السنوي مش الشهري."
+      },
+      {
+        "id": "es-b1-day14-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "¿Podría contarme qué espera de la persona que ____ este puesto?",
+        "sentenceEs": "¿Podría contarme qué espera de la persona que ____ este puesto?",
+        "choices": [
+          "ocupo",
+          "ocupe",
+          "ocupamos",
+          "ocupé"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day14",
+        "sourceSentenceId": "es-b1-day14-s07",
+        "explanationAr": "«¿Podría contarme qué espera de la persona que ocupe este puesto?» — بعد «la persona que» بنستخدم صيغة الشرط «ocupe» لأن الشخص لسه مش محدد، مش المضارع العادي."
+      }
+    ],
+    "es-b1-day15": [
+      {
+        "id": "es-b1-day15-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Deberías apuntarte al curso con un amigo; así no lo dejas a la segunda semana.",
+        "sentenceEs": "Deberías apuntarte al curso con un amigo; así no lo dejas a la segunda semana.",
+        "choices": [
+          "الأفضل إنك تسجل في الكورس لوحدك؛ كده مش هتسيبه بعد أسبوع.",
+          "الأفضل إنك تسجل في الكورس مع صاحبك؛ كده مش هتسيبه بعد أسبوع.",
+          "قبل ما تبدأ، الأفضل تعمل خطة واقعية مش خطة عشر ساعات في اليوم.",
+          "لما بيكون عندي امتحان قريب، بصحى بدري وبذاكر بصوت عالي."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day15",
+        "sourceSentenceId": "es-b1-day15-s02",
+        "explanationAr": "«Deberías apuntarte al curso con un amigo; así no lo dejas a la segunda semana.» — «con un amigo» يعني مع صاحبك مش لوحدك، و«no lo dejas» يعني مش هتسيبه، فالنصيحة إنه يسجل مع حد."
+      },
+      {
+        "id": "es-b1-day15-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "El día antes del examen no deberías estudiar hasta las tres de la mañana.",
+        "sentenceEs": "El día antes del examen no deberías estudiar hasta las tres de la mañana.",
+        "choices": [
+          "اليوم اللي قبل الامتحان مش المفروض تذاكر لتلاتة الضهر.",
+          "الشهر ده لازم أدرس تلات ساعات في اليوم لو عايز أوصل للامتحان.",
+          "اليوم اللي قبل الامتحان مش المفروض تذاكر لتلاتة الفجر.",
+          "لازم نسلّم الشغل الجمعة، فالأسبوع ده مش هخرج بالليل."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day15",
+        "sourceSentenceId": "es-b1-day15-s06",
+        "explanationAr": "«El día antes del examen no deberías estudiar hasta las tres de la mañana.» — «hasta las tres de la mañana» يعني لتلاتة الفجر مش الضهر، و«no deberías» نصيحة إنه مايذاكرش لحد الوقت ده."
+      },
+      {
+        "id": "es-b1-day15-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "No ____ falta memorizar todo: es mejor entender las reglas y practicar con ejemplos.",
+        "sentenceEs": "No ____ falta memorizar todo: es mejor entender las reglas y practicar con ejemplos.",
+        "choices": [
+          "hace",
+          "hacen",
+          "hacer",
+          "haga"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day15",
+        "sourceSentenceId": "es-b1-day15-s05",
+        "explanationAr": "«No hace falta memorizar todo: es mejor entender las reglas y practicar con ejemplos.» — «hace falta» تعبير ثابت بالمفرد معناه مش لازم، مش «hacen» ولا «hacer»."
+      },
+      {
+        "id": "es-b1-day15-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Al final aprobé, aunque el día del examen estaba convencido de que iba a suspender.",
+        "sentenceEs": "Al final aprobé, aunque el día del examen estaba convencido de que iba a suspender.",
+        "choices": [
+          "في الآخر سقطت، مع إن يوم الامتحان كنت متأكد إني هنجح.",
+          "الضغط بيتعبني جدًا، وعشان كده بنام وحش الأسبوع اللي قبله.",
+          "مش لازم تحفظ كل حاجة: الأحسن تفهم القواعد وتتمرن على أمثلة.",
+          "في الآخر نجحت، مع إن يوم الامتحان كنت متأكد إني هسقط."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day15",
+        "sourceSentenceId": "es-b1-day15-s10",
+        "explanationAr": "«Al final aprobé, aunque el día del examen estaba convencido de que iba a suspender.» — «aprobé» يعني نجح، و«aunque» بتدّي المفارقة إنه كان متأكد إنه هيسقط."
+      },
+      {
+        "id": "es-b1-day15-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Si te ____ por bloques de veinte minutos, aguantas más y te cansas menos.",
+        "sentenceEs": "Si te ____ por bloques de veinte minutos, aguantas más y te cansas menos.",
+        "choices": [
+          "organices",
+          "organizas",
+          "organizarás",
+          "organizar"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day15",
+        "sourceSentenceId": "es-b1-day15-s08",
+        "explanationAr": "«Si te organizas por bloques de veinte minutos, aguantas más y te cansas menos.» — بعد «si» في شرط حقيقي بنستخدم المضارع «organizas»، والنتيجة كمان بالمضارع «aguantas»."
+      }
+    ],
+    "es-b1-day16": [
+      {
+        "id": "es-b1-day16-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Antes cenaba fuera casi todos los días; ahora cocino en casa de lunes a jueves.",
+        "sentenceEs": "Antes cenaba fuera casi todos los días; ahora cocino en casa de lunes a jueves.",
+        "choices": [
+          "قبل كده كنت بتعشى بره كل يوم تقريبًا؛ دلوقتي بطبخ في البيت في الويكند بس.",
+          "قبل كده كنت بتعشى بره كل يوم تقريبًا؛ دلوقتي بطبخ في البيت من الاتنين للخميس.",
+          "من سنتين كنت بدخّن، ومن ساعتها عمري ما رجعت أجربه.",
+          "بنام سبع ساعات، بعمل رياضة مرتين في الأسبوع، وبشرب قهوة أقل."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day16",
+        "sourceSentenceId": "es-b1-day16-s01",
+        "explanationAr": "«Antes cenaba fuera casi todos los días; ahora cocino en casa de lunes a jueves.» — «antes… ahora» بتقابل العادة القديمة بالجديدة، و«de lunes a jueves» يعني من الاتنين للخميس مش الويكند بس."
+      },
+      {
+        "id": "es-b1-day16-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Al principio me costaba mucho, pero ahora lo echo de menos si no lo hago.",
+        "sentenceEs": "Al principio me costaba mucho, pero ahora lo echo de menos si no lo hago.",
+        "choices": [
+          "في الأول كان صعب عليّا جدًا، بس دلوقتي بوحشني لو مش عملته.",
+          "في الأول كان سهل عليّا جدًا، بس دلوقتي بوحشني لو مش عملته.",
+          "ابدأوا بحاجة صغيرة: امشوا ربع ساعة بعد الأكل.",
+          "سبت الأسانسير وبطلع الأربع أدوار على رجليّا، مع إني بوصل عرقان."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day16",
+        "sourceSentenceId": "es-b1-day16-s04",
+        "explanationAr": "«Al principio me costaba mucho, pero ahora lo echo de menos si no lo hago.» — «me costaba» يعني كان صعب عليه في الأول مش سهل، و«lo echo de menos» يعني بقى بيوحشه لما مايعملوش."
+      },
+      {
+        "id": "es-b1-day16-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "No se trata de cambiar todo en un mes, ____ de mantener lo que empiezas.",
+        "sentenceEs": "No se trata de cambiar todo en un mes, ____ de mantener lo que empiezas.",
+        "choices": [
+          "sino",
+          "pero",
+          "aunque",
+          "entonces"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day16",
+        "sourceSentenceId": "es-b1-day16-s06",
+        "explanationAr": "«No se trata de cambiar todo en un mes, sino de mantener lo que empiezas.» — «sino» بتربط نفي بإثبات بديل: مش تغيير كل حاجة في شهر، إنما الحفاظ على اللي بتبدأه، و«si no» كتابة خاطئة في المكان ده."
+      },
+      {
+        "id": "es-b1-day16-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Lo que peor llevo es el móvil por la noche: lo miro y luego no puedo dormir.",
+        "sentenceEs": "Lo que peor llevo es el móvil por la noche: lo miro y luego no puedo dormir.",
+        "choices": [
+          "أصعب حاجة عندي هي الموبايل الصبح: ببص فيه وبعدين مش بقدر أنام.",
+          "قبل كده كنت بنام الساعة واحدة؛ دلوقتي لو مش في السرير الساعة حداشر، اليوم اللي بعده بيبان عليّا.",
+          "أصعب حاجة عندي هي الموبايل بالليل: ببص فيه وبعدين مش بقدر أنام.",
+          "الموضوع مش إنك تغيّر كل حاجة في شهر، إنما إنك تحافظ على اللي بتبدأه."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day16",
+        "sourceSentenceId": "es-b1-day16-s10",
+        "explanationAr": "«Lo que peor llevo es el móvil por la noche: lo miro y luego no puedo dormir.» — «lo que peor llevo» يعني أصعب حاجة عليه، و«por la noche» بالليل مش الصبح، وده اللي بيخليه مايقدرش ينام."
+      },
+      {
+        "id": "es-b1-day16-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Cambiad una sola cosa cada vez y ____, para ver el progreso.",
+        "sentenceEs": "Cambiad una sola cosa cada vez y ____, para ver el progreso.",
+        "choices": [
+          "apuntarla",
+          "apuntadla",
+          "apuntad",
+          "apuntando"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day16",
+        "sourceSentenceId": "es-b1-day16-s07",
+        "explanationAr": "«Cambiad una sola cosa cada vez y apuntadla, para ver el progreso.» — «apuntadla» أمر لجمع المخاطب ومربوط بضمير المفعول، يعني اكتبوا الحاجة الواحدة دي عشان تشوفوا التقدم."
+      }
+    ],
+    "es-b1-day17": [
+      {
+        "id": "es-b1-day17-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Buenos días, vengo a renovar el permiso; ¿me dice qué documentos tengo que traer?",
+        "sentenceEs": "Buenos días, vengo a renovar el permiso; ¿me dice qué documentos tengo que traer?",
+        "choices": [
+          "مساء الخير، جاي أجدّد التصريح؛ ممكن تقولي إيه الورق اللي لازم أجببه؟",
+          "لو مش جايب الشهادة الأصلية، مش نقدر نقبل الطلب.",
+          "صباح الخير، جاي أجدّد التصريح؛ ممكن تقولي إيه الورق اللي لازم أجببه؟",
+          "ممكن حضرتك تقولي الطلب ده بيتسلّم في شبّاك رقم كام؟"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day17",
+        "sourceSentenceId": "es-b1-day17-s01",
+        "explanationAr": "«Buenos días, vengo a renovar el permiso; ¿me dice qué documentos tengo que traer?» — «vengo a renovar» يعني جاي يجدّد تصريح عنده مش يطلع واحد جديد، و«qué documentos tengo que traer» سؤال عن الورق اللي لازم يببه."
+      },
+      {
+        "id": "es-b1-day17-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Rellené el impreso, pero me falta la firma del propietario.",
+        "sentenceEs": "Rellené el impreso, pero me falta la firma del propietario.",
+        "choices": [
+          "ملّيت الاستمارة، بس ناقصني توقيع صاحب العقار.",
+          "ملّيت الاستمارة، بس ناقصني توقيع صاحب الشغل.",
+          "لو سمحت، أعتقد فيه غلط في اسمي؛ ممكن تصححه؟",
+          "لو رجعت الخميس الصبح، هنسلّمك الورقة من غير أي مشكلة."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day17",
+        "sourceSentenceId": "es-b1-day17-s05",
+        "explanationAr": "«Rellené el impreso, pero me falta la firma del propietario.» — «rellené el impreso» يعني ملّى الاستمارة، و«la firma del propietario» توقيع صاحب العقار مش صاحب الشغل."
+      },
+      {
+        "id": "es-b1-day17-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Siempre que el pago ____ hecho, el trámite se resuelve el mismo día.",
+        "sentenceEs": "Siempre que el pago ____ hecho, el trámite se resuelve el mismo día.",
+        "choices": [
+          "esté",
+          "está",
+          "estará",
+          "estaba"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day17",
+        "sourceSentenceId": "es-b1-day17-s06",
+        "explanationAr": "«Siempre que el pago esté hecho, el trámite se resuelve el mismo día.» — بعد «siempre que» بنستخدم صيغة الشرط «esté» مش المضارع العادي، والنتيجة إن الإجراء بيتخلص نفس اليوم."
+      },
+      {
+        "id": "es-b1-day17-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Al final lo arreglé, pero tuve que volver tres veces y traer copias de todo.",
+        "sentenceEs": "Al final lo arreglé, pero tuve que volver tres veces y traer copias de todo.",
+        "choices": [
+          "في الآخر ظبطتها، بس اضطرّيت أرجع مرتين وأجيب صور من كل حاجة.",
+          "بشرط إن الدفع يكون اتعمل، الإجراء بيتخلص نفس اليوم.",
+          "قالوا لي المهلة خمساشر يوم شغل، وده مبيسبليش وقت.",
+          "في الآخر ظبطتها، بس اضطرّيت أرجع تلات مرات وأجيب صور من كل حاجة."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day17",
+        "sourceSentenceId": "es-b1-day17-s10",
+        "explanationAr": "«Al final lo arreglé, pero tuve que volver tres veces y traer copias de todo.» — «lo arreglé» يعني ظبطها في الآخر، و«tres veces» تلات مرات مش مرتين، و«copias de todo» صور من كل حاجة."
+      },
+      {
+        "id": "es-b1-day17-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Tiene que pedir cita por internet; si ____ sin cita, no le atienden.",
+        "sentenceEs": "Tiene que pedir cita por internet; si ____ sin cita, no le atienden.",
+        "choices": [
+          "venga",
+          "viene",
+          "venir",
+          "vendrá"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day17",
+        "sourceSentenceId": "es-b1-day17-s04",
+        "explanationAr": "«Tiene que pedir cita por internet; si viene sin cita, no le atienden.» — بعد «si» في شرط حقيقي بنستخدم المضارع «viene»، و«no le atienden» يعني مش هيخلصوا معاه لو جه من غير ميعاد."
+      }
+    ],
+    "es-b1-day18": [
+      {
+        "id": "es-b1-day18-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Es el piso: el dueño me ha dicho que lo vende y tengo que salir en dos meses.",
+        "sentenceEs": "Es el piso: el dueño me ha dicho que lo vende y tengo que salir en dos meses.",
+        "choices": [
+          "الموضوع الشقة: صاحبها قال لي إنه بيبيعها ولازم أمشي في تلات شهور.",
+          "الموضوع الشقة: صاحبها قال لي إنه بيبيعها ولازم أمشي في شهرين.",
+          "يا خبر، آسفة. مفيش طريقة تفضل فيها لو صاحبها الجديد أجّرلك؟",
+          "ممكن أسأل، بس لسه مش عارف؛ صاحب الشقة عايز يبيعها فاضية."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day18",
+        "sourceSentenceId": "es-b1-day18-s02",
+        "explanationAr": "«Es el piso: el dueño me ha dicho que lo vende y tengo que salir en dos meses.» — «el dueño me ha dicho» يعني صاحب الشقة بلّغه، و«en dos meses» شهرين مش تلاتة، والمشكلة إنه لازم يمشي."
+      },
+      {
+        "id": "es-b1-day18-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Esa idea me gusta: pierdo veinte minutos, pero gano en precio y en tranquilidad.",
+        "sentenceEs": "Esa idea me gusta: pierdo veinte minutos, pero gano en precio y en tranquilidad.",
+        "choices": [
+          "الفكرة دي عجباني: أخسر تلاتين دقيقة، بس أكسب في السعر والهدوء.",
+          "فاهم. ولو تدور على حاجة أبعد شوية، قريبة من آخر المترو؟",
+          "الفكرة دي عجباني: أخسر عشرين دقيقة، بس أكسب في السعر والهدوء.",
+          "نقدر نبص سوا بعد الضهر ونعمل لستة بتلات أربع شقق."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day18",
+        "sourceSentenceId": "es-b1-day18-s14",
+        "explanationAr": "«Esa idea me gusta: pierdo veinte minutos, pero gano en precio y en tranquilidad.» — «pierdo… pero gano» بتقابل الخسارة بالكسب، و«veinte minutos» عشرين دقيقة مش تلاتين، والمكسب في السعر والهدوء."
+      },
+      {
+        "id": "es-b1-day18-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Entonces tienes dos meses, que no es mucho pero ____ es nada.",
+        "sentenceEs": "Entonces tienes dos meses, que no es mucho pero ____ es nada.",
+        "choices": [
+          "tampoco",
+          "también",
+          "nunca",
+          "ninguno"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day18",
+        "sourceSentenceId": "es-b1-day18-s05",
+        "explanationAr": "«Entonces tienes dos meses, que no es mucho pero tampoco es nada.» — «tampoco» بتوافق النفي اللي قبلها: مش كتير وفي نفس الوقت مش صفر، و«también» مش بتنفع بعد نفي."
+      },
+      {
+        "id": "es-b1-day18-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Prometido. Te mando foto de cualquier contrato antes de firmar.",
+        "sentenceEs": "Prometido. Te mando foto de cualquier contrato antes de firmar.",
+        "choices": [
+          "وعد. هبعتلك صورة أي عقد قبل ما أوقع.",
+          "وعد. هبعتلك صورة أي عقد بعد ما أوقع.",
+          "وحاجة كمان: متوقعش على حاجة من غير ما تقراها مرتين ولا في نفس اليوم.",
+          "تمام. ولو مشيت الأمور، العشا عليّا احتفال."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day18",
+        "sourceSentenceId": "es-b1-day18-s34",
+        "explanationAr": "«Prometido. Te mando foto de cualquier contrato antes de firmar.» — «prometido» يعني وعد، و«antes de firmar» قبل التوقيع مش بعده، و«cualquier contrato» أي عقد."
+      },
+      {
+        "id": "es-b1-day18-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Es la opción más ____, pero la más difícil para mí, la verdad.",
+        "sentenceEs": "Es la opción más ____, pero la más difícil para mí, la verdad.",
+        "choices": [
+          "barato",
+          "barata",
+          "baratas",
+          "baratos"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day18",
+        "sourceSentenceId": "es-b1-day18-s12",
+        "explanationAr": "«Es la opción más barata, pero la más difícil para mí, la verdad.» — «la opción» مؤنث مفرد، فالصفة لازم تكون مؤنثة مفردة «barata» مش «barato» ولا «baratas»، والجملة بتقابل الأرخص بالأصعب."
+      }
+    ],
+    "es-b1-day19": [
+      {
+        "id": "es-b1-day19-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Buenos días, vengo a presentar una reclamación por el pedido que llegó roto.",
+        "sentenceEs": "Buenos días, vengo a presentar una reclamación por el pedido que llegó roto.",
+        "choices": [
+          "صباح الخير، جاي أقدّم شكوى على الطلب اللي وصل متأخر.",
+          "صباح الخير، جاي أقدّم شكوى على الطلب اللي وصل مكسور.",
+          "عايز أتكلم مع المسؤول، لأن في خدمة العملاء محدش حلّ لي المشكلة.",
+          "بعتلهم تلات إيميلات ولسه مجانيش أي رد."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day19",
+        "sourceSentenceId": "es-b1-day19-s01",
+        "explanationAr": "«Buenos días, vengo a presentar una reclamación por el pedido que llegó roto.» — «presentar una reclamación» يعني يقدّم شكوى رسمية، و«llegó roto» يعني وصل مكسور مش متأخر."
+      },
+      {
+        "id": "es-b1-day19-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "El recibo demuestra que lo compré aquí el día doce, así que no hay duda.",
+        "sentenceEs": "El recibo demuestra que lo compré aquí el día doce, así que no hay duda.",
+        "choices": [
+          "الفاتورة تثبت إني اشتريته من هنا يوم عشرين، فمفيش شك.",
+          "ممكن تكتب لي رقم الشكوى دي؟",
+          "الفاتورة تثبت إني اشتريته من هنا يوم اتناشر، فمفيش شك.",
+          "مش عايز كوبون: عايز الفلوس ترجع على نفس الكارت اللي دفعت بيه."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day19",
+        "sourceSentenceId": "es-b1-day19-s08",
+        "explanationAr": "«El recibo demuestra que lo compré aquí el día doce, así que no hay duda.» — «el recibo demuestra» يعني الفاتورة تثبت، و«el día doce» يوم اتناشر مش عشرين، وده اللي بيشيل الشك."
+      },
+      {
+        "id": "es-b1-day19-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Exijo que me ____ el dinero o que me cambien el producto hoy mismo.",
+        "sentenceEs": "Exijo que me ____ el dinero o que me cambien el producto hoy mismo.",
+        "choices": [
+          "devuelvan",
+          "devuelven",
+          "devolverán",
+          "devolvían"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day19",
+        "sourceSentenceId": "es-b1-day19-s05",
+        "explanationAr": "«Exijo que me devuelvan el dinero o que me cambien el producto hoy mismo.» — بعد «exijo que» بنستخدم صيغة الشرط «devuelvan» و«cambien» مش المضارع العادي، لأنه طلب مش حقيقة."
+      },
+      {
+        "id": "es-b1-day19-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Al final me devolvieron el dinero, pero solo después de hablar con el encargado.",
+        "sentenceEs": "Al final me devolvieron el dinero, pero solo después de hablar con el encargado.",
+        "choices": [
+          "في الآخر رجّعوا الفلوس، بس قبل ما اتكلم مع المدير.",
+          "لو مجانيش رد في خمساشر يوم، هروح مكتب حماية المستهلك.",
+          "حسب الضمان، الإصلاح ببلاش في أول سنتين.",
+          "في الآخر رجّعوا الفلوس، بس بعد ما اتكلمت مع المدير."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day19",
+        "sourceSentenceId": "es-b1-day19-s10",
+        "explanationAr": "«Al final me devolvieron el dinero, pero solo después de hablar con el encargado.» — «me devolvieron el dinero» يعني رجّعوا الفلوس، و«solo después de hablar» يعني بعد ما اتكلم مع المدير مش قبله."
+      },
+      {
+        "id": "es-b1-day19-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Según la garantía, la reparación es ____ durante los dos primeros años.",
+        "sentenceEs": "Según la garantía, la reparación es ____ durante los dos primeros años.",
+        "choices": [
+          "gratuito",
+          "gratuita",
+          "gratuitas",
+          "gratuitos"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day19",
+        "sourceSentenceId": "es-b1-day19-s03",
+        "explanationAr": "«Según la garantía, la reparación es gratuita durante los dos primeros años.» — «la reparación» مؤنث مفرد، فالصفة «gratuita» مؤنثة مفردة مش «gratuito»، والضمان بيغطي أول سنتين."
+      }
+    ],
+    "es-b1-day20": [
+      {
+        "id": "es-b1-day20-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Este año he conseguido ahorrar cien euros al mes, aunque al principio parecía imposible.",
+        "sentenceEs": "Este año he conseguido ahorrar cien euros al mes, aunque al principio parecía imposible.",
+        "choices": [
+          "السنة دي قدرت أوفّر مية يورو في الشهر، مع إنها في الأول كانت مستحيلة.",
+          "السنة دي قدرت أوفّر ميتين يورو في الشهر، مع إنها في الأول كانت مستحيلة.",
+          "لسه بدفع قرض العربية وباقيلي سنتين.",
+          "قبل ما أشتري حاجة غالية، بستنى أسبوع وبعدين أقرر إذا كنت محتاجها."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day20",
+        "sourceSentenceId": "es-b1-day20-s01",
+        "explanationAr": "«Este año he conseguido ahorrar cien euros al mes, aunque al principio parecía imposible.» — «he conseguido ahorrar» يعني قدر يوفّر، و«cien euros» مية مش ميتين، و«aunque» بتدّي إنها كانت صعبة في الأول."
+      },
+      {
+        "id": "es-b1-day20-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Te ofrezco pagar la mitad ahora y la otra mitad el mes que viene.",
+        "sentenceEs": "Te ofrezco pagar la mitad ahora y la otra mitad el mes que viene.",
+        "choices": [
+          "أنا أعرض عليك أدفع النص دلوقتي والنص التاني الأسبوع الجاي.",
+          "أفضّل إني مش أطلب فلوس من صاحب: الديون بتغيّر العلاقات.",
+          "أختي بتكتب كل المصاريف في نوتة وكده تعرف مرتبها بيروح فين.",
+          "أنا أعرض عليك أدفع النص دلوقتي والنص التاني الشهر الجاي."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day20",
+        "sourceSentenceId": "es-b1-day20-s05",
+        "explanationAr": "«Te ofrezco pagar la mitad ahora y la otra mitad el mes que viene.» — «la mitad ahora» يعني النص دلوقتي، و«el mes que viene» الشهر الجاي مش الأسبوع الجاي."
+      },
+      {
+        "id": "es-b1-day20-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Si ____ más ahorros, cambiaría de piso mañana mismo.",
+        "sentenceEs": "Si ____ más ahorros, cambiaría de piso mañana mismo.",
+        "choices": [
+          "tuviera",
+          "tengo",
+          "tendré",
+          "tuve"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day20",
+        "sourceSentenceId": "es-b1-day20-s03",
+        "explanationAr": "«Si tuviera más ahorros, cambiaría de piso mañana mismo.» — الشرط المستحيل بياخد «tuviera» في أوله و«cambiaría» في الجواب، مش «tengo» ولا «tendré»."
+      },
+      {
+        "id": "es-b1-day20-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Mi plan es sencillo: ahorrar seis meses, luego mudarme y por último cambiar de trabajo.",
+        "sentenceEs": "Mi plan es sencillo: ahorrar seis meses, luego mudarme y por último cambiar de trabajo.",
+        "choices": [
+          "خطتي بسيطة: أوفّر ست شهور، بعدين أغيّر الشغل، وفي الآخر أنقل.",
+          "خطتي بسيطة: أوفّر ست شهور، بعدين أنقل، وفي الآخر أغيّر الشغل.",
+          "لو نتقاسم مصاريف البيت، كل واحد هيدفع حوالي أربعميت.",
+          "بطّلت أستخدم كارت الائتمان لأني في الآخر كنت بدفع الضعف."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day20",
+        "sourceSentenceId": "es-b1-day20-s10",
+        "explanationAr": "«Mi plan es sencillo: ahorrar seis meses, luego mudarme y por último cambiar de trabajo.» — الترتيب هو التوفير الأول، بعدين النقل، وفي الآخر تغيير الشغل، مش العكس."
+      },
+      {
+        "id": "es-b1-day20-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "He ____ de usar la tarjeta de crédito porque al final pagaba el doble.",
+        "sentenceEs": "He ____ de usar la tarjeta de crédito porque al final pagaba el doble.",
+        "choices": [
+          "dejando",
+          "dejar",
+          "dejado",
+          "dejé"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day20",
+        "sourceSentenceId": "es-b1-day20-s09",
+        "explanationAr": "«He dejado de usar la tarjeta de crédito porque al final pagaba el doble.» — بعد «he» بنحط اسم المفعول «dejado»، والتعبير «dejar de» + مصدر معناه بطّل، والسبب إنه كان بيدفع الضعف."
+      }
+    ],
+    "es-b1-day21": [
+      {
+        "id": "es-b1-day21-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Nuestro vuelo lleva tres horas de retraso y nadie nos ha explicado nada.",
+        "sentenceEs": "Nuestro vuelo lleva tres horas de retraso y nadie nos ha explicado nada.",
+        "choices": [
+          "طيارتنا متأخرة ساعتين ومحدش شرح لنا أي حاجة.",
+          "إيه الخيارات عندنا: طيارة تانية النهارده ولا فندق وطيران بكرة؟",
+          "طيارتنا متأخرة تلات ساعات ومحدش شرح لنا أي حاجة.",
+          "حسب اللوايح، لو التأخير زاد عن خمس ساعات، من حقنا أكل ومكالمات."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day21",
+        "sourceSentenceId": "es-b1-day21-s01",
+        "explanationAr": "«Nuestro vuelo lleva tres horas de retraso y nadie nos ha explicado nada.» — «lleva tres horas de retraso» يعني التأخير وصل تلات ساعات مش ساعتين، و«nadie nos ha explicado nada» يعني محدش قالهم أي حاجة."
+      },
+      {
+        "id": "es-b1-day21-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Nos han dado un vale de diez euros, y con eso no se cena en este aeropuerto.",
+        "sentenceEs": "Nos han dado un vale de diez euros, y con eso no se cena en este aeropuerto.",
+        "choices": [
+          "أدّونا كوبون بعشرة يورو، وبالمبلغ ده مش هتتعشى في المطار ده.",
+          "أدّونا كوبون بعشرين يورو، وبالمبلغ ده مش هتتعشى في المطار ده.",
+          "لو مش طلعنا قبل الستة، هنخسر الرحلة اللي في مدريد.",
+          "حفظت التذاكر وكروت الطيران عشان لو طلبت تعويض."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day21",
+        "sourceSentenceId": "es-b1-day21-s06",
+        "explanationAr": "«Nos han dado un vale de diez euros, y con eso no se cena en este aeropuerto.» — «un vale de diez euros» كوبون بعشرة مش عشرين، و«no se cena» يعني بالمبلغ ده مش هيتعشى في المطار."
+      },
+      {
+        "id": "es-b1-day21-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Quiero que me ____ el cambio sin cobrarme la diferencia, porque el retraso no es culpa nuestra.",
+        "sentenceEs": "Quiero que me ____ el cambio sin cobrarme la diferencia, porque el retraso no es culpa nuestra.",
+        "choices": [
+          "den",
+          "dan",
+          "darán",
+          "daban"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day21",
+        "sourceSentenceId": "es-b1-day21-s04",
+        "explanationAr": "«Quiero que me den el cambio sin cobrarme la diferencia, porque el retraso no es culpa nuestra.» — بعد «quiero que» بنستخدم صيغة الشرط «den» مش «dan»، والطلب إن التغيير من غير فرق سعر لأن التأخير مش غلطتهم."
+      },
+      {
+        "id": "es-b1-day21-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "La próxima vez pagaré un poco más por un vuelo directo y evitaré las conexiones.",
+        "sentenceEs": "La próxima vez pagaré un poco más por un vuelo directo y evitaré las conexiones.",
+        "choices": [
+          "المرة الجاية هدفع شوية زيادة على طيارة فيها تغيير وأتجنب الرحلات المباشرة.",
+          "في الآخر غيّروا لنا الطيارة وكمان أدّونا فندق قريب من المطار.",
+          "لو كنا حجزنا مع شركة تانية، يمكن مكانش حصلنا المشكلة دي.",
+          "المرة الجاية هدفع شوية زيادة على طيارة مباشرة وأتجنب الرحلات اللي فيها تغيير."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day21",
+        "sourceSentenceId": "es-b1-day21-s10",
+        "explanationAr": "«La próxima vez pagaré un poco más por un vuelo directo y evitaré las conexiones.» — «un vuelo directo» طيارة مباشرة، و«evitaré las conexiones» يعني هيتجنب الرحلات اللي فيها تغيير، مش العكس."
+      },
+      {
+        "id": "es-b1-day21-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Si ____ reservado con otra compañía, quizá no habríamos tenido este problema.",
+        "sentenceEs": "Si ____ reservado con otra compañía, quizá no habríamos tenido este problema.",
+        "choices": [
+          "hemos",
+          "hubiéramos",
+          "hubiera",
+          "habremos"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day21",
+        "sourceSentenceId": "es-b1-day21-s09",
+        "explanationAr": "«Si hubiéramos reservado con otra compañía, quizá no habríamos tenido este problema.» — الشرط المستحيل في الماضي بياخد «hubiéramos» + اسم المفعول في أوله، والجواب «habríamos tenido»، والكلام عن حاجة ما حصلتش."
+      }
+    ],
+    "es-b1-day22": [
+      {
+        "id": "es-b1-day22-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Un vecino me contó que había visto el cartel pegado en la puerta, aunque no pudo leerlo entero.",
+        "sentenceEs": "Un vecino me contó que había visto el cartel pegado en la puerta, aunque no pudo leerlo entero.",
+        "choices": [
+          "جار قالي إنه شاف اللافتة ملزوقة على الباب، بس قدر يقراها كلها.",
+          "جار قالي إنه شاف اللافتة ملزوقة على الباب، بس مقدرش يقراها كلها.",
+          "على ما يبدو، القرار لسه مش رسمي، بس الخبر ماشي في كل حتة.",
+          "بيتقال إن الميزانية خلصت وعشان كده عايزين يقفلوها."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day22",
+        "sourceSentenceId": "es-b1-day22-s03",
+        "explanationAr": "«Un vecino me contó que había visto el cartel pegado en la puerta, aunque no pudo leerlo entero.» — «me contó que había visto» يعني الجار حكاله اللي شافه، و«no pudo leerlo entero» يعني مقدرش يقراها كلها مش قدر."
+      },
+      {
+        "id": "es-b1-day22-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Yo no lo tengo claro: puede que sea verdad, pero también puede ser un rumor.",
+        "sentenceEs": "Yo no lo tengo claro: puede que sea verdad, pero también puede ser un rumor.",
+        "choices": [
+          "أنا مش متأكد: ممكن يكون صح، وممكن برضه يكون كلام.",
+          "أنا متأكد: ممكن يكون صح، وممكن برضه يكون كلام.",
+          "حسب صفحة الجرنال المحلي، مدة الأشغال بتخلص في يونيو.",
+          "لو عايز تتأكد، الأحسن تسأل في مكتب الحي ومتثقش في جروب الموبايل."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day22",
+        "sourceSentenceId": "es-b1-day22-s05",
+        "explanationAr": "«Yo no lo tengo claro: puede que sea verdad, pero también puede ser un rumor.» — «no lo tengo claro» يعني مش متأكد، و«puede que sea» بتدّي الشك، وممكن يكون كلام مش حقيقة."
+      },
+      {
+        "id": "es-b1-day22-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Dicen que el ayuntamiento ____ a cerrar la piscina del barrio el mes que viene.",
+        "sentenceEs": "Dicen que el ayuntamiento ____ a cerrar la piscina del barrio el mes que viene.",
+        "choices": [
+          "va",
+          "van",
+          "vaya",
+          "irá"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day22",
+        "sourceSentenceId": "es-b1-day22-s01",
+        "explanationAr": "«Dicen que el ayuntamiento va a cerrar la piscina del barrio el mes que viene.» — بعد «dicen que» بنستخدم المضارع «va» مش صيغة الشرط، و«el ayuntamiento» مفرد فالفعل يفضل مفرد، والكلام عن الشهر الجاي."
+      },
+      {
+        "id": "es-b1-day22-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Antes de opinar, conviene esperar el comunicado oficial y leerlo con calma.",
+        "sentenceEs": "Antes de opinar, conviene esperar el comunicado oficial y leerlo con calma.",
+        "choices": [
+          "بعد ما تقول رأيك، الأحسن تستنى البيان الرسمي وتقراه بهدوء.",
+          "أنا شايف إن الناس بتكبر الموضوع لما تعيد تبعت رسالة من غير ما تتأكد.",
+          "من المحتمل إن الأسبوع الجاي يكون فيه اجتماع مفتوح للسكان.",
+          "قبل ما تقول رأيك، الأحسن تستنى البيان الرسمي وتقراه بهدوء."
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day22",
+        "sourceSentenceId": "es-b1-day22-s10",
+        "explanationAr": "«Antes de opinar, conviene esperar el comunicado oficial y leerlo con calma.» — «antes de opinar» يعني قبل ما تقول رأيك مش بعده، و«el comunicado oficial» البيان الرسمي."
+      },
+      {
+        "id": "es-b1-day22-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Es probable que la semana que viene ____ una reunión abierta para los vecinos.",
+        "sentenceEs": "Es probable que la semana que viene ____ una reunión abierta para los vecinos.",
+        "choices": [
+          "hay",
+          "haya",
+          "habrá",
+          "había"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day22",
+        "sourceSentenceId": "es-b1-day22-s07",
+        "explanationAr": "«Es probable que la semana que viene haya una reunión abierta para los vecinos.» — بعد «es probable que» بنستخدم صيغة الشرط «haya» مش «hay»، والاجتماع المفتوح للسكان الأسبوع الجاي."
+      }
+    ],
+    "es-b1-day23": [
+      {
+        "id": "es-b1-day23-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Cada bolsa de plástico que usamos un minuto tarda siglos en desaparecer.",
+        "sentenceEs": "Cada bolsa de plástico que usamos un minuto tarda siglos en desaparecer.",
+        "choices": [
+          "كل كيس بلاستيك بنستخدمه دقيقة بيفضل سنين عشان يختفي.",
+          "عشان كده، خلّوا معاكم دايمًا شنطة قماش في الشنطة.",
+          "كل كيس بلاستيك بنستخدمه دقيقة بيفضل قرون عشان يختفي.",
+          "لو فصلنا الزبالة في البيت، إعادة التدوير بتنجح أكتر بكتير."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day23",
+        "sourceSentenceId": "es-b1-day23-s01",
+        "explanationAr": "«Cada bolsa de plástico que usamos un minuto tarda siglos en desaparecer.» — «tarda siglos» يعني بيفضل قرون مش سنين، و«usamos un minuto» يعني بنستخدمه دقيقة واحدة بس."
+      },
+      {
+        "id": "es-b1-day23-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "El año pasado el barrio gastó menos agua porque arreglaron las tuberías.",
+        "sentenceEs": "El año pasado el barrio gastó menos agua porque arreglaron las tuberías.",
+        "choices": [
+          "السنة اللي فاتت الحي استهلك مياه أقل لأنهم صلّحوا المواسير.",
+          "السنة اللي فاتت الحي استهلك مياه أكتر لأنهم صلّحوا المواسير.",
+          "بسبب الحرارة، محاصيل كتير ضاعت والأسعار غلت.",
+          "مش لازم تعمل كل حاجة: بتغييرات صغيرة بنوصل لحاجة كويسة."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day23",
+        "sourceSentenceId": "es-b1-day23-s04",
+        "explanationAr": "«El año pasado el barrio gastó menos agua porque arreglaron las tuberías.» — «gastó menos agua» يعني استهلك مياه أقل مش أكتر، والسبب إنهم صلّحوا المواسير."
+      },
+      {
+        "id": "es-b1-day23-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "____ las luces que no necesiten: el consumo baja y la factura también.",
+        "sentenceEs": "____ las luces que no necesiten: el consumo baja y la factura también.",
+        "choices": [
+          "Apaguen",
+          "Apagan",
+          "Apagaron",
+          "Apagarán"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day23",
+        "sourceSentenceId": "es-b1-day23-s05",
+        "explanationAr": "«Apaguen las luces que no necesiten: el consumo baja y la factura también.» — «Apaguen» أمر لجمع المخاطب، والجملة توصية مش كلام عن حاجة بتحصل، والنتيجة إن الاستهلاك والفاتورة بيقلوا."
+      },
+      {
+        "id": "es-b1-day23-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Compartamos el coche cuando vamos al trabajo; así contaminamos menos.",
+        "sentenceEs": "Compartamos el coche cuando vamos al trabajo; así contaminamos menos.",
+        "choices": [
+          "خلّينا نتشارك العربية لما نروح الشغل؛ كده بنلوّث أكتر.",
+          "خلّينا نتشارك العربية لما نروح الشغل؛ كده بنلوّث أقل.",
+          "لو رمينا الهدوم اللي لسه تنفع، المشكلة مش بتختفي، بس بتتنقل مكان تاني.",
+          "اطفي النور اللي مش محتاجينه: الاستهلاك بيقل والفاتورة كمان."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day23",
+        "sourceSentenceId": "es-b1-day23-s08",
+        "explanationAr": "«Compartamos el coche cuando vamos al trabajo; así contaminamos menos.» — «compartamos el coche» يعني نتشارك العربية، و«contaminamos menos» يعني بنلوّث أقل مش أكتر."
+      },
+      {
+        "id": "es-b1-day23-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Lo importante es empezar hoy, aunque ____ con una cosa pequeña.",
+        "sentenceEs": "Lo importante es empezar hoy, aunque ____ con una cosa pequeña.",
+        "choices": [
+          "sería",
+          "sea",
+          "era",
+          "sido"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day23",
+        "sourceSentenceId": "es-b1-day23-s10",
+        "explanationAr": "«Lo importante es empezar hoy, aunque sea con una cosa pequeña.» — بعد «aunque» هنا بنستخدم صيغة الشرط «sea» لأن المعنى حتى لو، مش «es»."
+      }
+    ],
+    "es-b1-day24": [
+      {
+        "id": "es-b1-day24-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Empezó bien. Salimos a las seis de la mañana con el coche lleno y el depósito lleno.",
+        "sentenceEs": "Empezó bien. Salimos a las seis de la mañana con el coche lleno y el depósito lleno.",
+        "choices": [
+          "بدأت كويس. طلعنا الساعة ستة الصبح والعربية مليانة والتنك مليان.",
+          "بدأت كويس. طلعنا الساعة ستة الصبح والعربية فاضية والتنك مليان.",
+          "بعد ساعتين كنا خلاص على طريق الساحل، والشمس كانت حلوة خالص.",
+          "عند التحويلة. الجي بي إس ودّانا على طريق ترابي مش موجود في الخريطة."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day24",
+        "sourceSentenceId": "es-b1-day24-s04",
+        "explanationAr": "«Empezó bien. Salimos a las seis de la mañana con el coche lleno y el depósito lleno.» — «empezó bien» يعني البداية كانت حلوة، و«el coche lleno» يعني العربية مليانة مش فاضية، والتنك كمان مليان."
+      },
+      {
+        "id": "es-b1-day24-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Paramos enseguida y bajamos. Teníamos una rueda pinchada y no llevábamos repuesto.",
+        "sentenceEs": "Paramos enseguida y bajamos. Teníamos una rueda pinchada y no llevábamos repuesto.",
+        "choices": [
+          "وقفنا على طول ونزلنا. كان عندنا كاوتش مفرقع وكان معانا استبن.",
+          "كأن حاجة بتتحك تحت. وكان فيه ريحة شياط.",
+          "وقفنا على طول ونزلنا. كان عندنا كاوتش مفرقع وماكانش معانا استبن.",
+          "ولا شرطة. قعدنا ساعة مستنيين حد يعدي."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day24",
+        "sourceSentenceId": "es-b1-day24-s14",
+        "explanationAr": "«Paramos enseguida y bajamos. Teníamos una rueda pinchada y no llevábamos repuesto.» — «una rueda pinchada» يعني كاوتش مفرقع، و«no llevábamos repuesto» يعني ماكانش معاهم استبن خالص."
+      },
+      {
+        "id": "es-b1-day24-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Dijeron que la tarjeta no había ____ y que la habitación se había dado a otra persona.",
+        "sentenceEs": "Dijeron que la tarjeta no había ____ y que la habitación se había dado a otra persona.",
+        "choices": [
+          "funcionado",
+          "funcionando",
+          "funcionar",
+          "funcionó"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day24",
+        "sourceSentenceId": "es-b1-day24-s26",
+        "explanationAr": "«Dijeron que la tarjeta no había funcionado y que la habitación se había dado a otra persona.» — بعد «había» بنحط اسم المفعول «funcionado» عشان نتكلم عن حاجة حصلت قبل الكلام، والمعنى إن الكارت ماشتغلش والأوضة اتأجرت لحد تاني."
+      },
+      {
+        "id": "es-b1-day24-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Sí. Nos dieron una habitación mejor en otro hotel de la misma cadena, con desayuno.",
+        "sentenceEs": "Sí. Nos dieron una habitación mejor en otro hotel de la misma cadena, con desayuno.",
+        "choices": [
+          "أيوه. إدونا أوضة أحسن في فندق تاني تابع لنفس السلسلة، ومن غير فطار.",
+          "أيوه. إدونا أوضة أحسن في فندق تاني تابع لنفس السلسلة، ومعاها فطار.",
+          "قعدنا في كافيه واتصلنا بالمركز الرئيسي بتاع السلسلة.",
+          "خلصت على خير، بس وصلنا الساعة عشرة بالليل واليوم ده ماشفناش البحر."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day24",
+        "sourceSentenceId": "es-b1-day24-s33",
+        "explanationAr": "«Sí. Nos dieron una habitación mejor en otro hotel de la misma cadena, con desayuno.» — «una habitación mejor» أوضة أحسن، و«en otro hotel de la misma cadena» فندق تاني تابع لنفس السلسلة، و«con desayuno» ومعاها فطار."
+      },
+      {
+        "id": "es-b1-day24-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Bueno, la próxima vez que ____ un coche, revisa el repuesto antes de salir.",
+        "sentenceEs": "Bueno, la próxima vez que ____ un coche, revisa el repuesto antes de salir.",
+        "choices": [
+          "alquilas",
+          "alquiles",
+          "alquilarás",
+          "alquilabas"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day24",
+        "sourceSentenceId": "es-b1-day24-s40",
+        "explanationAr": "«Bueno, la próxima vez que alquiles un coche, revisa el repuesto antes de salir.» — بعد «la próxima vez que» بنستخدم صيغة الشرط «alquiles» لأن الكلام عن مرة جاية، وبعدها أمر «revisa» يبص على الاستبن قبل ما يطلع."
+      }
+    ],
+    "es-b1-day25": [
+      {
+        "id": "es-b1-day25-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "La última que vi era más lenta de lo que esperaba, pero la historia era buenísima.",
+        "sentenceEs": "La última que vi era más lenta de lo que esperaba, pero la historia era buenísima.",
+        "choices": [
+          "آخر واحد شفته كان أسرع مما توقعت، بس الحكاية كانت حلوة خالص.",
+          "بالنسبة لي، الفيلم يستاهل لما يخليك تفكر فيه بعدها بيومين.",
+          "آخر واحد شفته كان أبطأ مما توقعت، بس الحكاية كانت حلوة خالص.",
+          "في المقابل، الكتاب بيديك تفاصيل أكتر، بس محتاج صبر أكتر."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day25",
+        "sourceSentenceId": "es-b1-day25-s03",
+        "explanationAr": "«La última que vi era más lenta de lo que esperaba, pero la historia era buenísima.» — «más lenta de lo que esperaba» يعني أبطأ مما كان متوقع مش أسرع، و«pero» بتقلب التوقع لصالح الحكاية."
+      },
+      {
+        "id": "es-b1-day25-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Lo mejor que he leído este año es una novela corta sobre una familia que se muda.",
+        "sentenceEs": "Lo mejor que he leído este año es una novela corta sobre una familia que se muda.",
+        "choices": [
+          "أحسن حاجة قريتها السنة دي رواية قصيرة عن عيلة بتتنقل.",
+          "أحسن حاجة قريتها السنة دي رواية طويلة عن عيلة بتتنقل.",
+          "المسلسلات ليها ميزة: تقدر توقف وقت ما تحب وترجع تاني يوم.",
+          "مش الأشهر ولا الأكثر مبيعًا، وعشان كده بالظبط عجبتني."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day25",
+        "sourceSentenceId": "es-b1-day25-s06",
+        "explanationAr": "«Lo mejor que he leído este año es una novela corta sobre una familia que se muda.» — «lo mejor que he leído» أحسن حاجة قراها، و«una novela corta» رواية قصيرة مش طويلة، والكلام عن عيلة بتتنقل."
+      },
+      {
+        "id": "es-b1-day25-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "¿Qué vale la pena ver? Todo el mundo me lo pregunta y nunca sé qué ____.",
+        "sentenceEs": "¿Qué vale la pena ver? Todo el mundo me lo pregunta y nunca sé qué ____.",
+        "choices": [
+          "contestar",
+          "contesto",
+          "contestaré",
+          "contestaba"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day25",
+        "sourceSentenceId": "es-b1-day25-s01",
+        "explanationAr": "«¿Qué vale la pena ver? Todo el mundo me lo pregunta y nunca sé qué contestar.» — بعد «sé qué» بنحط المصدر «contestar» مش صيغة مصرفية، و«vale la pena» معناها يستاهل."
+      },
+      {
+        "id": "es-b1-day25-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Al final, lo que vale la pena es lo que te hace querer contárselo a alguien.",
+        "sentenceEs": "Al final, lo que vale la pena es lo que te hace querer contárselo a alguien.",
+        "choices": [
+          "في الآخر، اللي يستاهل هو اللي يخليك عايز تحتفظ بيه لنفسك.",
+          "في الآخر، اللي يستاهل هو اللي يخليك عايز تحكيه لحد.",
+          "ومتثقش في التقييم لوحده: فيلم بتلات نجوم ممكن يكون هو بتاعك إنت.",
+          "لو بتحب الحكايات السريعة، ابدأ بحاجة قصيرة مش بالكلاسيكي المعتاد."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day25",
+        "sourceSentenceId": "es-b1-day25-s10",
+        "explanationAr": "«Al final, lo que vale la pena es lo que te hace querer contárselo a alguien.» — «contárselo a alguien» يعني يحكيه لحد، مش يحتفظ بيه لنفسه، وده اللي بيفرق عنده."
+      },
+      {
+        "id": "es-b1-day25-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Si te gustan las historias rápidas, ____ por algo corto y no por el clásico de siempre.",
+        "sentenceEs": "Si te gustan las historias rápidas, ____ por algo corto y no por el clásico de siempre.",
+        "choices": [
+          "empiece",
+          "empieza",
+          "empezarás",
+          "empezabas"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day25",
+        "sourceSentenceId": "es-b1-day25-s08",
+        "explanationAr": "«Si te gustan las historias rápidas, empieza por algo corto y no por el clásico de siempre.» — «empieza» أمر للمخاطب المفرد، والنصيحة إنه يبدأ بحاجة قصيرة مش بالكلاسيكي المعتاد."
+      }
+    ],
+    "es-b1-day26": [
+      {
+        "id": "es-b1-day26-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Las videollamadas evitan viajes largos, aunque cansan más que una reunión normal.",
+        "sentenceEs": "Las videollamadas evitan viajes largos, aunque cansan más que una reunión normal.",
+        "choices": [
+          "مكالمات الفيديو بتوفر سفر طويل، بس بتتعب أكتر من اجتماع عادي.",
+          "مكالمات الفيديو بتوفر سفر طويل، بس بتتعب أقل من اجتماع عادي.",
+          "من ناحية، الشغل من البيت بيديني مرونة؛ ومن ناحية تانية، عمري ما بفصل خلاص.",
+          "التعلم بالتطبيقات عملي، بس محدش بيصحح لك النطق بجد."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day26",
+        "sourceSentenceId": "es-b1-day26-s03",
+        "explanationAr": "«Las videollamadas evitan viajes largos, aunque cansan más que una reunión normal.» — «evitan viajes largos» يعني بتوفر السفر الطويل، و«aunque cansan más» يعني بتتعب أكتر مش أقل من الاجتماع العادي."
+      },
+      {
+        "id": "es-b1-day26-q02",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Lo importante no es la herramienta, sino para qué la usamos.",
+        "sentenceEs": "Lo importante no es la herramienta, sino para qué la usamos.",
+        "choices": [
+          "المهم مش الأداة، المهم إمتى بنستخدمها.",
+          "ناس كتير بتقول إن التكنولوجيا بتخلي الوحدة أكتر، وفي جزء من كلامهم صح.",
+          "المهم مش الأداة، المهم بنستخدمها في إيه.",
+          "لو مطفيناش الموبايل بالليل، النوم بتبوظ شوية شوية."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day26",
+        "sourceSentenceId": "es-b1-day26-s08",
+        "explanationAr": "«Lo importante no es la herramienta, sino para qué la usamos.» — «lo importante no es la herramienta» يعني المهم مش الأداة، و«para qué la usamos» بيسأل عن الغرض من الاستخدام مش عن وقته."
+      },
+      {
+        "id": "es-b1-day26-q03",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "El móvil me ahorra tiempo, pero también me quita la mañana sin que me ____ cuenta.",
+        "sentenceEs": "El móvil me ahorra tiempo, pero también me quita la mañana sin que me ____ cuenta.",
+        "choices": [
+          "dé",
+          "da",
+          "dará",
+          "daba"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day26",
+        "sourceSentenceId": "es-b1-day26-s01",
+        "explanationAr": "«El móvil me ahorra tiempo, pero también me quita la mañana sin que me dé cuenta.» — بعد «sin que» بنستخدم صيغة الشرط «dé» مش «da»، والمعنى إنه بياخد الصبح كله من غير ما يحس."
+      },
+      {
+        "id": "es-b1-day26-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Al final, la pregunta no es si la tecnología es buena, sino cómo la repartimos en el día.",
+        "sentenceEs": "Al final, la pregunta no es si la tecnología es buena, sino cómo la repartimos en el día.",
+        "choices": [
+          "في الآخر السؤال هو إذا كانت التكنولوجيا حلوة ولا وحشة، مش إزاي نوزعها في يومنا.",
+          "في الآخر السؤال مش إذا كانت التكنولوجيا حلوة ولا وحشة، السؤال إزاي نوزعها في يومنا.",
+          "من المحتمل إننا بعد عشر سنين نشتغل بطريقة تانية وما ناخدش بالنا.",
+          "أنا بحاول أسيب الموبايل في أوضة تانية لما أذاكر، وبينفع معايا."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day26",
+        "sourceSentenceId": "es-b1-day26-s10",
+        "explanationAr": "«Al final, la pregunta no es si la tecnología es buena, sino cómo la repartimos en el día.» — السؤال مش إذا كانت حلوة ولا وحشة، إنما إزاي نوزعها في اليوم، والنفي في أول الجملة هو اللي بيحدد المعنى."
+      },
+      {
+        "id": "es-b1-day26-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Es probable que dentro de diez años ____ de otra manera y ni lo notemos.",
+        "sentenceEs": "Es probable que dentro de diez años ____ de otra manera y ni lo notemos.",
+        "choices": [
+          "trabajamos",
+          "trabajemos",
+          "trabajaremos",
+          "trabajábamos"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day26",
+        "sourceSentenceId": "es-b1-day26-s06",
+        "explanationAr": "«Es probable que dentro de diez años trabajemos de otra manera y ni lo notemos.» — بعد «es probable que» بنستخدم صيغة الشرط «trabajemos» و«notemos» مش المضارع العادي، والكلام عن عشر سنين جاية."
+      }
+    ],
+    "es-b1-day27": [
+      {
+        "id": "es-b1-day27-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Propongo que empecemos por lo más barato, que además es lo más urgente.",
+        "sentenceEs": "Propongo que empecemos por lo más barato, que además es lo más urgente.",
+        "choices": [
+          "أقترح نبدأ بالأرخص، وهو كمان الأكتر إلحاحًا.",
+          "أقترح نبدأ بالأغلى، وهو كمان الأكتر إلحاحًا.",
+          "سلة الزبالة بقالها أسبوعين مليانة ومحدش بيفضيها.",
+          "خلّينا نعمل حملة نضافة للجنينة صباح سبت ونبلّغ الكل."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day27",
+        "sourceSentenceId": "es-b1-day27-s06",
+        "explanationAr": "«Propongo que empecemos por lo más barato, que además es lo más urgente.» — «lo más barato» هو الأرخص مش الأغلى، و«lo más urgente» بيأكد إنه أول حاجة تتعمل."
+      },
+      {
+        "id": "es-b1-day27-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "La acera de la calle principal está ____ y por eso la gente mayor no sale sola.",
+        "sentenceEs": "La acera de la calle principal está ____ y por eso la gente mayor no sale sola.",
+        "choices": [
+          "roto",
+          "rotas",
+          "rota",
+          "rotos"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day27",
+        "sourceSentenceId": "es-b1-day27-s02",
+        "explanationAr": "«La acera de la calle principal está rota y por eso la gente mayor no sale sola.» — «la acera» كلمة مؤنثة مفردة، فالصفة لازم تيجي مؤنثة مفردة زي «rota» مش «roto» ولا «rotos»، والنتيجة إن الكبار مش بيخرجوا لوحدهم."
+      },
+      {
+        "id": "es-b1-day27-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Firmemos una petición corta, con tres puntos claros y sin discursos largos.",
+        "sentenceEs": "Firmemos una petición corta, con tres puntos claros y sin discursos largos.",
+        "choices": [
+          "نمضي عريضة قصيرة، بتلات نقاط واضحة ومن غير كلام طويل.",
+          "نمضي عريضة طويلة، بتلات نقاط واضحة ومن غير كلام طويل.",
+          "لازم نصلّح نور الجنينة: بالليل الواحد بيخاف يعدي من هناك.",
+          "لو كل عمارة اتكلمت مع بوابها، المشكلة بتتحل أسرع."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day27",
+        "sourceSentenceId": "es-b1-day27-s08",
+        "explanationAr": "«Firmemos una petición corta, con tres puntos claros y sin discursos largos.» — «corta» يعني قصيرة مش طويلة، والجملة بتطلب عريضة من غير كلام كتير."
+      },
+      {
+        "id": "es-b1-day27-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "No hace falta esperar a que el barrio cambie entero: con una calle arreglada ya se nota.",
+        "sentenceEs": "No hace falta esperar a que el barrio cambie entero: con una calle arreglada ya se nota.",
+        "choices": [
+          "لازم نستنى الحي كله يتغير: شارع واحد يتصلح والفرق بيبان.",
+          "مش لازم نستنى الحي كله يتغير: شارع واحد يتصلح والفرق بيبان.",
+          "في حيّنا ناقص مكان الولاد يقعدوا فيه بعد الضهر.",
+          "المفروض نطلب اجتماع مع البلدية قبل ما الشهر يخلص."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day27",
+        "sourceSentenceId": "es-b1-day27-s10",
+        "explanationAr": "«No hace falta esperar a que el barrio cambie entero: con una calle arreglada ya se nota.» — «no hace falta esperar» معناه إننا مش لازم نستنى، والفرق بيبان من شارع واحد."
+      },
+      {
+        "id": "es-b1-day27-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Deberíamos pedir una reunión con el ayuntamiento antes de que ____ el mes.",
+        "sentenceEs": "Deberíamos pedir una reunión con el ayuntamiento antes de que ____ el mes.",
+        "choices": [
+          "acaba",
+          "acabará",
+          "acababa",
+          "acabe"
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day27",
+        "sourceSentenceId": "es-b1-day27-s05",
+        "explanationAr": "«Deberíamos pedir una reunión con el ayuntamiento antes de que acabe el mes.» — بعد «antes de que» بنستخدم صيغة الشرط «acabe» مش «acaba»، والكلام عن الاجتماع قبل آخر الشهر."
+      }
+    ],
+    "es-b1-day28": [
+      {
+        "id": "es-b1-day28-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "El año pasado intenté aprender a nadar y lo dejé a las tres semanas.",
+        "sentenceEs": "El año pasado intenté aprender a nadar y lo dejé a las tres semanas.",
+        "choices": [
+          "السنة اللي فاتت حاولت أتعلم أعوم وسِبت بعد تلات أسابيع.",
+          "السنة اللي فاتت حاولت أتعلم أعوم وكمّلت بعد تلات أسابيع.",
+          "سجلت في دروس مرتين في الأسبوع ودفعت مقدمًا عشان ما أستسلمش.",
+          "أول دروس كانت صعبة: كنت بطلع تعبان وضهري بيوجعني."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day28",
+        "sourceSentenceId": "es-b1-day28-s01",
+        "explanationAr": "«El año pasado intenté aprender a nadar y lo dejé a las tres semanas.» — «lo dejé» يعني سِبت الفكرة بعد تلات أسابيع مش كمّلت، والكلام عن السنة اللي فاتت."
+      },
+      {
+        "id": "es-b1-day28-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "No fue por falta de ganas, sino porque me daba vergüenza que la gente me ____.",
+        "sentenceEs": "No fue por falta de ganas, sino porque me daba vergüenza que la gente me ____.",
+        "choices": [
+          "ve",
+          "viera",
+          "verá",
+          "veía"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day28",
+        "sourceSentenceId": "es-b1-day28-s02",
+        "explanationAr": "«No fue por falta de ganas, sino porque me daba vergüenza que la gente me viera.» — بعد «me daba vergüenza que» بنستخدم صيغة الشرط «viera» مش «ve»، والمعنى إن السبب كان الكسوف من نظرة الناس."
+      },
+      {
+        "id": "es-b1-day28-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Lo importante es no compararse con quien ya sabe, sino con uno mismo de la semana pasada.",
+        "sentenceEs": "Lo importante es no compararse con quien ya sabe, sino con uno mismo de la semana pasada.",
+        "choices": [
+          "المهم ما تقارنش نفسك بنفسك الأسبوع اللي فات، قارن نفسك باللي بيعرف.",
+          "المرة دي بدأت في مجموعة صغيرة، عشان محدش يبصلي كتير.",
+          "المهم ما تقارنش نفسك باللي بيعرف، قارن نفسك بنفسك الأسبوع اللي فات.",
+          "لما أفشل أسبوع، مابخدهاش نهاية: برجع تاني يوم وخلاص."
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day28",
+        "sourceSentenceId": "es-b1-day28-s06",
+        "explanationAr": "«Lo importante es no compararse con quien ya sabe, sino con uno mismo de la semana pasada.» — المقارنة المطلوبة هي بنفسك الأسبوع اللي فات، مش باللي بيعرف، والجملة بتبدأ بنفي المقارنة التانية."
+      },
+      {
+        "id": "es-b1-day28-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "No fue rápido ni bonito, pero lo hice; y eso me da fuerza para lo que venga después.",
+        "sentenceEs": "No fue rápido ni bonito, pero lo hice; y eso me da fuerza para lo que venga después.",
+        "choices": [
+          "كان سريع وحلو، وعملته؛ وده بيديني قوة للي جاي.",
+          "ماكانش سريع ولا حلو، بس عملته؛ وده بيديني قوة للي جاي.",
+          "طلبت من صاحبي يسألني كل حد إذا كنت رحت، عشان يديني شوية ضغط.",
+          "امبارح، لأول مرة، عدّيت الحوض كله من غير ما أقف."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day28",
+        "sourceSentenceId": "es-b1-day28-s10",
+        "explanationAr": "«No fue rápido ni bonito, pero lo hice; y eso me da fuerza para lo que venga después.» — الجملة بتنفي إنه كان سريع أو حلو، وبعد كده بتقول إنه عمله، والقوة جاية من إنه عمله مش من شكله."
+      },
+      {
+        "id": "es-b1-day28-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Ayer, por primera vez, ____ la piscina entera sin pararme.",
+        "sentenceEs": "Ayer, por primera vez, ____ la piscina entera sin pararme.",
+        "choices": [
+          "crucé",
+          "cruzo",
+          "cruzaré",
+          "cruzaba"
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day28",
+        "sourceSentenceId": "es-b1-day28-s09",
+        "explanationAr": "«Ayer, por primera vez, crucé la piscina entera sin pararme.» — «ayer» و«por primera vez» بيدلوا على حدث خلص مرة واحدة، فالفعل يجي في الماضي البسيط «crucé» مش المضارع ولا المستقبل."
+      }
+    ],
+    "es-b1-day29": [
+      {
+        "id": "es-b1-day29-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Mi abuela guarda las cartas en una caja de metal y las lee cuando está triste.",
+        "sentenceEs": "Mi abuela guarda las cartas en una caja de metal y las lee cuando está triste.",
+        "choices": [
+          "جدتي بتحفظ الجوابات في علبة صفيح وتقراها لما تزعل.",
+          "جدتي بترمي الجوابات في علبة صفيح وتقراها لما تزعل.",
+          "إحنا مابقيناش نكتب جوابات: بنبعت رسايل بتختفي في دقيقة.",
+          "زمان الناس كانت تزور من غير ميعاد؛ دلوقتي بناخد ميعاد حتى عشان نسلم."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day29",
+        "sourceSentenceId": "es-b1-day29-s01",
+        "explanationAr": "«Mi abuela guarda las cartas en una caja de metal y las lee cuando está triste.» — «guarda» يعني بتحفظ الجوابات في العلبة مش بترميها، وهي بتقراها لما تزعل."
+      },
+      {
+        "id": "es-b1-day29-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Lo que echo de menos no es el pasado, sino el tiempo que la gente tenía para ____.",
+        "sentenceEs": "Lo que echo de menos no es el pasado, sino el tiempo que la gente tenía para ____.",
+        "choices": [
+          "escuchan",
+          "escuchaba",
+          "escuchará",
+          "escuchar"
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day29",
+        "sourceSentenceId": "es-b1-day29-s08",
+        "explanationAr": "«Lo que echo de menos no es el pasado, sino el tiempo que la gente tenía para escuchar.» — بعد «para» بنستخدم المصدر «escuchar» مش فعل مصرّع زي «escuchan»، واللي بيوحشه هو الوقت اللي الناس كانت بتسمع فيه."
+      },
+      {
+        "id": "es-b1-day29-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Aunque las costumbres cambian, hay cosas que siguen igual, como comer juntos los viernes.",
+        "sentenceEs": "Aunque las costumbres cambian, hay cosas que siguen igual, como comer juntos los viernes.",
+        "choices": [
+          "رغم إن العادات بتتغير، فيه حاجات لسه زي ما هي، زي الفطار مع بعض يوم الجمعة.",
+          "رغم إن العادات بتتغير، فيه حاجات بقت مختلفة، زي الفطار مع بعض يوم الجمعة.",
+          "في بيتنا وصفة الكسكسي بتتنقل من الأم للبنت، ومحدش بيكتبها.",
+          "صح إن الشباب بيتكلموا أقل مع الجيران، بس كمان بيتنظموا بالموبايل."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day29",
+        "sourceSentenceId": "es-b1-day29-s04",
+        "explanationAr": "«Aunque las costumbres cambian, hay cosas que siguen igual, como comer juntos los viernes.» — «siguen igual» يعني لسه زي ما هي، مش بقت مختلفة، والجملة بتضرب مثال بالجمعة."
+      },
+      {
+        "id": "es-b1-day29-q04",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Mis padres creen que antes todo era más tranquilo; yo creo que era más difícil, simplemente.",
+        "sentenceEs": "Mis padres creen que antes todo era más tranquilo; yo creo que era más difícil, simplemente.",
+        "choices": [
+          "أهلي فاكرين إن زمان كل حاجة كانت أهدى؛ وأنا شايف إنها كانت أهدى برضه، وخلاص.",
+          "أهلي فاكرين إن زمان كل حاجة كانت أهدى؛ أنا شايف إنها كانت أصعب، وخلاص.",
+          "في الآخر، كل جيل بيختار يحتفظ بإيه من الماضي ويسيب إيه.",
+          "اللي بيوحشني مش الماضي، اللي بيوحشني الوقت اللي كان الناس عندها عشان تسمع."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day29",
+        "sourceSentenceId": "es-b1-day29-s07",
+        "explanationAr": "«Mis padres creen que antes todo era más tranquilo; yo creo que era más difícil, simplemente.» — رأي الأهل إن زمان كان أهدى، لكن المتكلم شايف إنه كان أصعب مش أهدى برضه."
+      },
+      {
+        "id": "es-b1-day29-q05",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Si ____ a los niños a saludar al vecino, esa costumbre no se pierde.",
+        "sentenceEs": "Si ____ a los niños a saludar al vecino, esa costumbre no se pierde.",
+        "choices": [
+          "enseñemos",
+          "enseñamos",
+          "enseñaremos",
+          "enseñábamos"
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day29",
+        "sourceSentenceId": "es-b1-day29-s09",
+        "explanationAr": "«Si enseñamos a los niños a saludar al vecino, esa costumbre no se pierde.» — بعد «si» في شرط حقيقي بنستخدم المضارع «enseñamos» مش صيغة الشرط «enseñemos»، والنتيجة إن العادة مش بتضيع."
+      }
+    ],
+    "es-b1-day30": [
+      {
+        "id": "es-b1-day30-q01",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Tomates, calabacín, dos kilos de naranjas y un pan que todavía está caliente. Ha sido una compra bastante impulsiva, la verdad.",
+        "sentenceEs": "Tomates, calabacín, dos kilos de naranjas y un pan que todavía está caliente. Ha sido una compra bastante impulsiva, la verdad.",
+        "choices": [
+          "طماطم وكوسة وكيلو برتقان واتنين عيش لسه سخنين. بصراحة كانت عملية شرا متهورة شوية.",
+          "طماطم وكوسة وكيلو برتقان واتنين عيش لسه سخنين. بصراحة كانت عملية شرا مدروسة شوية.",
+          "راجع من سوق الحي. فتحوا كشك جديد وخدت نص الكشك معايا البيت.",
+          "مش شايفها متهورة أوي. ده كله بيتاكل. المتهور إنك تشتري سجادة أو بغبغان."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day30",
+        "sourceSentenceId": "es-b1-day30-s04",
+        "explanationAr": "«Tomates, calabacín, dos kilos de naranjas y un pan que todavía está caliente. Ha sido una compra bastante impulsiva, la verdad.» — «bastante impulsiva» يعني شرا متهور مش مدروس، والكلام عن شرا السوق النهارده."
+      },
+      {
+        "id": "es-b1-day30-q02",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "No me ____. La tuya está sin usar y la mía está sin comprar.",
+        "sentenceEs": "No me ____. La tuya está sin usar y la mía está sin comprar.",
+        "choices": [
+          "tientas",
+          "tentarás",
+          "tientes",
+          "tentabas"
+        ],
+        "correctIndex": 2,
+        "sourceItemId": "es-b1-day30",
+        "sourceSentenceId": "es-b1-day30-s45",
+        "explanationAr": "«No me tientes. La tuya está sin usar y la mía está sin comprar.» — النهي مع «tú» بياخد صيغة الشرط «tientes» مش المضارع «tientas»، والمعنى إنه بيطلب منها ما يغريهوش."
+      },
+      {
+        "id": "es-b1-day30-q03",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Un barrio no sube ni baja solo. Sube cuando hay gente que se queda el tiempo suficiente para arreglar cosas pequeñas.",
+        "sentenceEs": "Un barrio no sube ni baja solo. Sube cuando hay gente que se queda el tiempo suficiente para arreglar cosas pequeñas.",
+        "choices": [
+          "الحي مش بيطلع ولا بينزل لوحده. بيطلع لما يكون فيه ناس بتفضل وقت كفاية عشان تصلح حاجات صغيرة.",
+          "الحي مش بيطلع ولا بينزل لوحده. بينزل لما يكون فيه ناس بتفضل وقت كفاية عشان تصلح حاجات صغيرة.",
+          "أنا شايفة ولا ده ولا ده. أنا شايفة إنه على حسب مين هيفضل فيه.",
+          "الرصيف المكسور، نور الجنينة، الزبالة اللي محدش بيشيلها. ولا حاجة من دي محتاجة خطة عشر سنين."
+        ],
+        "correctIndex": 0,
+        "sourceItemId": "es-b1-day30",
+        "sourceSentenceId": "es-b1-day30-s90",
+        "explanationAr": "«Un barrio no sube ni baja solo. Sube cuando hay gente que se queda el tiempo suficiente para arreglar cosas pequeñas.» — «no sube ni baja solo» يعني الحي مش بيتحرك لوحده، وبعدها بيقول إنه بيطلع لما الناس تفضل وتصلح، مش إنه بينزل."
+      },
+      {
+        "id": "es-b1-day30-q04",
+        "revision": "1",
+        "type": "cloze",
+        "prompt": "Complete the sentence with the missing word.",
+        "promptAr": "أكمل الجملة بالكلمة الناقصة.",
+        "sentenceEn": "Mil euros no arreglan nada grande, así que los ____ en lo que se ve: pintar la pared del parque y poner dos bancos.",
+        "sentenceEs": "Mil euros no arreglan nada grande, así que los ____ en lo que se ve: pintar la pared del parque y poner dos bancos.",
+        "choices": [
+          "gastaré",
+          "gastaba",
+          "gaste",
+          "gastaría"
+        ],
+        "correctIndex": 3,
+        "sourceItemId": "es-b1-day30",
+        "sourceSentenceId": "es-b1-day30-s128",
+        "explanationAr": "«Mil euros no arreglan nada grande, así que los gastaría en lo que se ve: pintar la pared del parque y poner dos bancos.» — الكلام عن حاجة لسه ما حصلتش، فالفعل بيجي في صيغة «gastaría» مش المستقبل، والفلوس هتتصرف على حاجة ظاهرة."
+      },
+      {
+        "id": "es-b1-day30-q05",
+        "revision": "1",
+        "type": "translate",
+        "prompt": "What does this sentence mean in Arabic?",
+        "promptAr": "ما معنى هذه الجملة بالعربية؟",
+        "sentenceEn": "Eso me consuela. Hasta el domingo.",
+        "sentenceEs": "Eso me consuela. Hasta el domingo.",
+        "choices": [
+          "ده بيضايقني. أشوفك يوم الحد.",
+          "ده بيصبرني. أشوفك يوم الحد.",
+          "ضغط الصاحب بينفع أكتر لأنه مش قادر يفصلك.",
+          "اتفقنا. ولو طلعتها، تبقى مديون لي بقهوة في الغالية."
+        ],
+        "correctIndex": 1,
+        "sourceItemId": "es-b1-day30",
+        "sourceSentenceId": "es-b1-day30-s159",
+        "explanationAr": "«Eso me consuela. Hasta el domingo.» — «me consuela» يعني الكلام ده بيصبره ويريّحه، مش بيضايقه، وبعدها بيسلم عليها للحد."
+      }
+    ]
+  }
+}
